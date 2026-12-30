@@ -53,7 +53,9 @@ Eine Verknüpfung lässt sich später lösen.
 
 ### Umsätze
 
-⌘N legt einen Umsatz an. Ein Kassenbon kann mehrere Positionen haben, jede mit eigener Kategorie und Aufteilung:
+⌘N legt einen Umsatz an. Unter dem Händler lässt sich ein **Artikel** eintragen, zum Beispiel was bei Amazon bestellt wurde. Das Feld ist freiwillig; BelegBox füllt es nie selbst aus. Der Artikel steht in den Umsätzen unter dem Händler, wird von der Suche gefunden und steht im Export. Beim Einlesen trägst du ihn in der Prüfansicht beim Bearbeiten der Zeile ein.
+
+Ein Kassenbon kann mehrere Positionen haben, jede mit eigener Kategorie und Aufteilung:
 
 | Aufteilung | Bedeutung |
 |---|---|
@@ -183,7 +185,7 @@ Alle Geräte verwenden denselben Ordner. Gehört das iPhone der zweiten Person, 
 - **Foto oder PDF auswählen** nimmt vorhandene Dateien.
 - In anderen Apps **Teilen** und dann BelegBox wählen. Auch hier musst du mit Face ID, Touch ID oder dem Passwort entsperren. Der Wiederherstellungscode geht nur in der App. BelegBox muss vorher einmal eingerichtet sein.
 
-Betrag, Händler und Datum werden vorgeschlagen. Beim Teilen gibt es keine Vorschläge, dort liest erst der Mac den Beleg. Ob der Beleg gemeinsam oder privat ist, wählst du vor dem Senden. Ohne Netz wird später gesendet.
+Betrag, Händler und Datum werden vorgeschlagen. Den Artikel kannst du selbst dazuschreiben. Beim Teilen gibt es keine Vorschläge, dort liest erst der Mac den Beleg. Ob der Beleg gemeinsam oder privat ist, wählst du vor dem Senden. Ohne Netz wird später gesendet.
 
 „In Prüfung am Mac“ heißt: angekommen, aber noch nicht entschieden. Danach steht dort „Übernommen“ oder „Abgelehnt“ mit Grund.
 
@@ -403,6 +405,7 @@ Touch ID und Face ID ersetzen Passwort und Code nicht. **Niemand kann verlorene 
 | „Eine andere BelegBox verwendet diesen Bestand gerade“ | Das andere BelegBox beenden und erneut versuchen. |
 | „Die Schlüsseldatei dieses Geräts ist beschädigt.“ | Mac: auf der Sperrseite **Sicherung wählen …** und mit dem damaligen Passwort oder Code einsetzen. Danach gilt dieses Passwort. Den Datenordner vorher nicht löschen. |
 | „Eine verschlüsselte Datei ist verändert, vertauscht oder gehört zu einem anderen Schlüssel.“ | Nichts löschen. Prüfen, wer Zugang zur Cloud hat, und die Datei dort aus dem Versionsverlauf zurückholen. |
+| „In der Cloud liegen Daten einer neueren Version von BelegBox.“ | BelegBox auf diesem Mac aktualisieren. Bis dahin ruht hier der Abgleich, eigene Änderungen warten. Das passiert mit Version 1.0.0 und 1.0.1, sobald ein anderes Gerät einen Artikel eingetragen hat. Verloren geht nichts. |
 | In der Cloud fehlen Daten | Dort aus dem Papierkorb zurückholen oder am Mac „Bestand ergänzen …“ wählen. |
 | „Auf diesem Mac fehlt eine Änderung, die ein anderer Mac schon kennt.“ | BelegBox auf allen anderen Macs öffnen und abgleichen. „Bestand ergänzen …“ nur, wenn die Änderung endgültig verloren ist. |
 | Die Datenbank lässt sich nicht öffnen | BelegBox verändert sie nicht und zeigt den Speicherort. Dort liegt auch der Ordner „Sicherungen“. |
