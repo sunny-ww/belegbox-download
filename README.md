@@ -29,7 +29,7 @@ Voraussetzung ist macOS 15 oder neuer.
 
 Die App ist signiert und von Apple geprüft. Alles Weitere steht im [Benutzerhandbuch](Benutzerhandbuch.md).
 
-**Updates:** *BelegBox → Nach Updates suchen …*. BelegBox sucht nur, wenn du den Befehl wählst. Bei mehreren Macs bitte alle zusammen aktualisieren.
+**Updates:** *BelegBox → Nach Updates suchen …* oder *Einstellungen → Updates*. Dort lässt sich auch eine automatische Suche einschalten (täglich, wöchentlich oder monatlich); ab Werk ist sie aus. Bei mehreren Macs bitte alle zusammen aktualisieren.
 
 ## Vor dem Einsatz
 
@@ -41,7 +41,7 @@ Die App ist signiert und von Apple geprüft. Alles Weitere steht im [Benutzerhan
 
 - Alle Daten liegen verschlüsselt auf deinem Mac. Der Herausgeber erhält keine Daten: kein Konto, keine Nutzungsstatistik, keine Fehlerberichte.
 - Ins Internet geht BelegBox nur dafür:
-  - **Updates**, wenn du danach suchst: Anfrage an GitHub, das dabei deine IP-Adresse sieht.
+  - **Updates**, wenn du danach suchst oder die automatische Suche einschaltest: Anfrage an GitHub, das dabei deine IP-Adresse sieht.
   - **Abgleich**, wenn du ihn einrichtest: über dein iCloud Drive oder deine Nextcloud. Dort liegen nur verschlüsselte Daten; Anzahl, Größe und Zeitpunkte der Dateien bleiben für den Anbieter sichtbar.
 - Exporte sind nicht verschlüsselt.
 

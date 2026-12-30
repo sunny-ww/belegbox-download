@@ -134,7 +134,11 @@ Fehlt auf einem Mac eine Änderung, die ein anderer schon kennt, gibt er iPhones
 
 ### Updates
 
-**BelegBox › Nach Updates suchen …** zeigt neue Versionen und installiert sie nach deiner Bestätigung. Eure Daten bleiben erhalten. In der Fassung aus dem Mac App Store fehlt der Befehl; dort kommen Updates über den App Store.
+**Einstellungen › Updates** zeigt die installierte Version. **Nach Updates suchen …** dort oder im Menü **BelegBox** zeigt neue Versionen und installiert sie nach deiner Bestätigung.
+
+Mit **Automatisch suchen** sucht BelegBox täglich, wöchentlich oder monatlich von selbst, solange es geöffnet ist. Ab Werk steht die Auswahl auf „Nie“. Eine neue Version meldet BelegBox unten im Fenster; geladen und installiert wird sie erst, wenn du es bestätigst.
+
+Eure Daten bleiben erhalten. In der Fassung aus dem Mac App Store fehlt der Bereich; dort kommen Updates über den App Store.
 
 ### Datenschutz und Löschen
 
