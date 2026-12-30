@@ -7,7 +7,7 @@ Gemeinsame Ausgaben zu zweit abrechnen, direkt auf dem Mac. Ohne Abo, ohne Konto
 ## Funktionen
 
 - Ausgaben, Rückerstattungen und Stornos erfassen und nach eurer Quote aufteilen; am Monatsende steht fest, wer wem wie viel überweist
-- PDF, Fotos, CSV und Excel einlesen, mit Texterkennung auf dem Mac und Prüfung vor der Übernahme
+- PDF, Fotos, Bildschirmfotos aus dem Bankprogramm, CSV und Excel einlesen, mit Texterkennung auf dem Mac und Prüfung vor der Übernahme
 - Hinweise auf mögliche Doppelbuchungen
 - Private und gemeinsame Belege, auf Wunsch ein eingeschränkter Zugang für den Mac der anderen Person
 - Monatsabschluss, Auswertungen und Export als Excel-Datei, CSV oder Archiv
@@ -33,7 +33,7 @@ Die App ist signiert und von Apple geprüft. Alles Weitere steht im [Benutzerhan
 
 ## Vor dem Einsatz
 
-- Version 1.0.0 ist die erste veröffentlichte Fassung. Der Abgleich ist mit automatischen Tests geprüft, aber noch kaum mit mehreren echten Geräten und echten Cloud-Konten. Lege regelmäßig eine Sicherung an einem anderen Ort an.
+- BelegBox ist neu. Der Abgleich ist mit automatischen Tests geprüft, aber noch kaum mit mehreren echten Geräten und echten Cloud-Konten. Lege regelmäßig eine Sicherung an einem anderen Ort an.
 - Eine App für iPhone und iPad ist in Vorbereitung.
 - BelegBox löst keine Überweisungen aus und ist keine Buchhaltung.
 

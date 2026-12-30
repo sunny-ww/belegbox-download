@@ -26,10 +26,12 @@ Oben steht der Ausgleich des Monats. „Wie berechnet?“ zeigt den Rechenweg. D
 
 ### Belege einlesen
 
-1. **Eingang** öffnen und PDF, Fotos, CSV oder Excel in das Fenster ziehen. Es geht auch mit ⌘O, ⌘V oder durch Ziehen auf das Dock-Symbol.
+1. **Eingang** öffnen und PDF, Fotos, CSV oder Excel in das Fenster ziehen. Es geht auch mit ⌘O oder durch Ziehen auf das Dock-Symbol. Ein kopiertes Bild, PDF oder eine kopierte Datei fügst du mit ⌘V oder **Einfügen** ein, auch ein Bildschirmfoto aus der Zwischenablage (⌃⇧⌘4).
 2. Falls nötig vorher einstellen, wer bezahlt hat, womit und für welchen Monat.
 3. In der Prüfansicht jede Zeile mit dem Original vergleichen. Die Fundstelle ist markiert, unsichere Angaben sind begründet. Mehrere Zeilen lassen sich zusammen ändern.
 4. **Übernehmen** wählen. Vorher ist nichts gespeichert: Wer die App während der Prüfung beendet, fügt die Dateien neu hinzu.
+
+Bildschirmfotos aus dem Bankprogramm gehen auch: Zeigt das Bild eine Umsatzliste mit Datum, Name und Betrag, wird jede Zahlung ein eigener Umsatz. Datum und Betrag müssen mit im Bild sein.
 
 Die Kontrollsumme vergleicht die gelesenen Beträge mit der Summe auf der Abrechnung. Bei einer Abweichung fehlt etwas oder wurde falsch gelesen.
 
@@ -243,7 +245,7 @@ Die Zeit stellst du bei „Sperren nach“ ein:
 | Sofort im Hintergrund | sperrt, sobald du zu einer anderen App wechselst |
 | Nach 1 Minute, 5 Minuten (Vorgabe), 15 Minuten oder 1 Stunde | sperrt nach dieser Zeit ohne Eingabe |
 
-Im App-Umschalter des iPhones ist der Inhalt verdeckt. Am Mac verdeckt BelegBox alle eigenen Fenster und Dialoge, sobald ein anderes Programm vorne ist oder du ein Fenster im Dock ablegst. Kommst du vor Ablauf der Zeit zurück, geht es ohne Passwort weiter. Nicht verdeckt werden Dialoge von macOS zum Öffnen und Speichern.
+Im App-Umschalter des iPhones ist der Inhalt verdeckt. Am Mac bleibt der Inhalt sichtbar, wenn du in ein anderes Programm wechselst. Wer das nicht möchte, schaltet **Inhalt verdecken, wenn ein anderes Programm vorne ist** ein; das gilt dann für alle Fenster und Dialoge, auch im Dock. Gesperrt wird in beiden Fällen nach der eingestellten Zeit. Kommst du vor Ablauf der Zeit zurück, geht es ohne Passwort weiter. Nicht verdeckt werden Dialoge von macOS zum Öffnen und Speichern.
 
 **Beim Sperren gehen nicht gespeicherte Eingaben in Formularen und Dialogen verloren.** Eine offene Prüfung im Eingang bleibt dagegen samt Dateien und Entscheidungen verschlüsselt erhalten. Nach dem Entsperren findest du sie unter **Eingang** wieder; BelegBox vergleicht sie dann neu mit deinen Umsätzen. Ein laufender Export bricht ab, starte ihn neu. Gesperrt nimmt BelegBox keine Belege an und gleicht nicht ab. Der Abgleich läuft nach dem Entsperren weiter. Fertig erfasste Belege warten auf dem iPhone, bis du es wieder entsperrst.
 
