@@ -1,6 +1,6 @@
 # Benutzerhandbuch – BelegBox 1.0
 
-Installation und Update stehen in der [Übersicht](README.md). Die App für iPhone und iPad ist noch nicht veröffentlicht; ihre Abschnitte gelten, sobald es sie gibt.
+Installation und Update stehen in der [Übersicht](README.md). Die App für iPhone und iPad ist fertig und wird nach dem abschließenden Test veröffentlicht.
 
 > Der Abgleich ist bisher vor allem mit automatischen Tests geprüft. Lege regelmäßig eine Sicherung an einem anderen Ort an.
 

@@ -1,8 +1,19 @@
 # BelegBox
 
-Gemeinsame Ausgaben zu zweit abrechnen, direkt auf dem Mac. Ohne Abo, ohne Konto, ohne Werbung.
+Gemeinsame Ausgaben zu zweit abrechnen: Belege unterwegs mit iPhone oder iPad erfassen, am Mac prüfen und abrechnen. Ohne Abo, ohne Konto, ohne Werbung.
 
 ![Übersicht](screenshots/uebersicht.png)
+
+## Mac, iPhone und iPad Hand in Hand
+
+1. **Unterwegs erfassen:** Beleg mit iPhone oder iPad fotografieren oder aus einer anderen App über „Teilen“ an BelegBox geben.
+2. **Verschlüsselt übertragen:** Der Beleg geht über euer iCloud Drive oder eure Nextcloud an den Mac.
+3. **Am Mac abrechnen:** Beleg prüfen, übernehmen und den Monat abschließen.
+4. **Überall nachsehen:** iPhone und iPad zeigen gemeinsame Umsätze und wer wem wie viel schuldet.
+
+Jede Person nutzt ihre eigenen Geräte. Private Belege sieht die andere Person auf dem iPhone nicht.
+
+Die App für iPhone und iPad ist fertig und wird gerade abschließend getestet. Danach wird sie veröffentlicht. Der Mac funktioniert auch ohne sie.
 
 ## Funktionen
 
@@ -12,7 +23,7 @@ Gemeinsame Ausgaben zu zweit abrechnen, direkt auf dem Mac. Ohne Abo, ohne Konto
 - Private und gemeinsame Belege, auf Wunsch ein eingeschränkter Zugang für den Mac der anderen Person
 - Monatsabschluss, Auswertungen und Export als Excel-Datei, CSV oder Archiv
 - Datenbank, Belege und Sicherungen verschlüsselt, mit Passwort und auf Wunsch Touch ID
-- Abgleich zwischen mehreren Macs über iCloud Drive oder Nextcloud, Ende zu Ende verschlüsselt
+- Abgleich zwischen Macs, iPhones und iPads über iCloud Drive oder Nextcloud, Ende zu Ende verschlüsselt
 
 ![Umsätze](screenshots/umsaetze.png)
 
@@ -33,13 +44,11 @@ Die App ist signiert und von Apple geprüft. Alles Weitere steht im [Benutzerhan
 
 ## Vor dem Einsatz
 
-- BelegBox ist neu. Der Abgleich ist mit automatischen Tests geprüft, aber noch kaum mit mehreren echten Geräten und echten Cloud-Konten. Lege regelmäßig eine Sicherung an einem anderen Ort an.
-- Eine App für iPhone und iPad ist in Vorbereitung.
 - BelegBox löst keine Überweisungen aus und ist keine Buchhaltung.
 
 ## Datenschutz
 
-- Alle Daten liegen verschlüsselt auf deinem Mac. Der Herausgeber erhält keine Daten: kein Konto, keine Nutzungsstatistik, keine Fehlerberichte.
+- Alle Daten liegen verschlüsselt auf deinen Geräten. Der Herausgeber erhält keine Daten: kein Konto, keine Nutzungsstatistik, keine Fehlerberichte.
 - Ins Internet geht BelegBox nur dafür:
   - **Updates**, wenn du danach suchst oder die automatische Suche einschaltest: Anfrage an GitHub, das dabei deine IP-Adresse sieht.
   - **Abgleich**, wenn du ihn einrichtest: über dein iCloud Drive oder deine Nextcloud. Dort liegen nur verschlüsselte Daten; Anzahl, Größe und Zeitpunkte der Dateien bleiben für den Anbieter sichtbar.
