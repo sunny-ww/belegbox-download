@@ -1,0 +1,52 @@
+name: "Fehler in der Übersetzung / Translation error"
+description: "Falscher, fehlender oder unverständlicher Text / Wrong, missing or unclear text"
+title: "[Übersetzung] "
+labels: ["translation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Dieses Issue ist öffentlich. Bitte keine echten Namen, Beträge, Belege, Kontodaten oder Passwörter angeben und keine Bildschirmfotos mit solchen Daten anhängen.**
+
+        **This issue is public. Please do not include real names, amounts, receipts, account details or passwords, and do not attach screenshots showing them.**
+  - type: dropdown
+    id: sprache
+    attributes:
+      label: "Sprache / Language"
+      options: ["English", "Español", "Français", "Italiano", "Nederlands", "Polski", "Türkçe", "Deutsch"]
+    validations:
+      required: true
+  - type: input
+    id: stelle
+    attributes:
+      label: "Stelle in der App / Where in the app"
+      placeholder: "z. B. Mac, Einstellungen, Sicherung / e.g. Mac, Settings, Backup"
+    validations:
+      required: true
+  - type: textarea
+    id: falsch
+    attributes:
+      label: "Falscher Text / Wrong text"
+      description: "Namen und Beträge bitte durch Beispiele ersetzen, etwa „Anna“ und „10 €“. / Please replace names and amounts with examples."
+    validations:
+      required: true
+  - type: textarea
+    id: vorschlag
+    attributes:
+      label: "Vorschlag / Suggestion"
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: "Version (falls bekannt / if known)"
+      placeholder: "1.2.0"
+    validations:
+      required: false
+  - type: checkboxes
+    id: daten
+    attributes:
+      label: "Datenschutz / Privacy"
+      options:
+        - label: "Meine Meldung enthält keine echten Finanzdaten. / My report contains no real financial data."
+          required: true

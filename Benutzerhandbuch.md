@@ -1,8 +1,10 @@
-# Benutzerhandbuch – BelegBox 1.1
+# Benutzerhandbuch – BelegBox 1.2
+
+English: [User guide](docs/en/Benutzerhandbuch.md)
 
 Installation und Update stehen in der [Übersicht](README.md). Die App für iPhone und iPad ist fertig und wird nach dem abschließenden Test veröffentlicht.
 
-> Der Abgleich und die Familie mit mehr als zwei Personen sind bisher vor allem mit automatischen Tests geprüft. Lege regelmäßig eine Sicherung an einem anderen Ort an.
+> Dieses Handbuch beschreibt Version 1.2. Der Abgleich zwischen mehreren echten Geräten, die Familie mit mehr als zwei Personen und die Apps für iPhone und iPad sind noch nicht auf echten Geräten abgenommen. Lege regelmäßig eine Sicherung an einem anderen Ort an.
 
 ## Inhalt
 
@@ -23,7 +25,7 @@ Ein Umsatz zählt erst, wenn Betrag, Zahler und Monat feststehen und kein Verdac
 
 ### Erster Start
 
-Zuerst das BelegBox-Passwort festlegen und den Wiederherstellungscode aufschreiben, siehe [Sicherheit](#sicherheit).
+Auf der ersten Seite kannst du die [Sprache](#sprache) wählen. Dann das BelegBox-Passwort festlegen und den Wiederherstellungscode aufschreiben, siehe [Sicherheit](#sicherheit).
 
 Danach fragt BelegBox, wie du beginnen möchtest:
 
@@ -79,9 +81,9 @@ Ein Kassenbon kann mehrere Positionen haben, jede mit eigener Kategorie und Auft
 | Nur Alex, Nur Kim, Nur Mia (eure Namen) | gehört einer Person allein |
 | Ignorieren | zählt nicht, mit Begründung |
 
-Mit **Gemeinsam** oder **Privat** legst du den ganzen Beleg fest, im Umsatzformular ebenso wie in der Prüfansicht, dort auch für mehrere Zeilen zusammen. Privat gehört nur der Person, die bezahlt hat, und ändert den Ausgleich nicht. Dafür muss feststehen, wer bezahlt hat; wechselt der Zahler, gehört der Beleg der neuen Person. Sind nur einzelne Positionen privat, bleibt der Beleg gemeinsam.
+Mit **Gemeinsam** oder **Privat** legst du den ganzen Beleg fest, im Umsatzformular ebenso wie in der Prüfansicht, dort auch für mehrere Zeilen zusammen. Privat gehört nur der Person, die bezahlt hat, und ändert den Ausgleich nicht. Dafür muss feststehen, wer bezahlt hat; wechselt der Zahler, gehört der Beleg der neuen Person. Sind nur einzelne Positionen privat, bleibt der Beleg gemeinsam. Wer dann was sieht, steht unter [Belege, die nur zum Teil privat sind](#belege-die-nur-zum-teil-privat-sind).
 
-Ein Mac mit eingeschränktem Zugang bekommt gemeinsame Belege und die eigenen privaten. Ein Mac mit vollem Zugang sieht alles.
+Ein Mac mit eingeschränktem Zugang bekommt gemeinsame Belege und die eigenen privaten. Von einzelnen privaten Positionen der anderen sieht er nur den Betrag. Ein Mac mit vollem Zugang sieht alles.
 
 Womit neue Belege beginnen, stellst du unter **Einstellungen › Datenschutz** ein, am iPhone in den Einstellungen unter „Neue Belege“. Standard ist gemeinsam. Die Vorbelegung gilt nur auf diesem Gerät und ändert vorhandene Umsätze nicht. Eine Händlerregel mit eigener Aufteilung geht am Mac vor.
 
@@ -91,7 +93,19 @@ Der Monat ergibt sich in dieser Reihenfolge: von Hand gewählt, Wertstellung, Be
 
 ### Ausgleich bezahlen
 
-Nach der Überweisung mit ⇧⌘N die Zahlung erfassen: **Weiter …**, dann **Speichern**. Teilbeträge sind möglich, auch nach dem Abschluss. Sind mehrere Überweisungen nötig, erfasse jede einzeln.
+In der **Übersicht** und unter **Abschlüsse** steht neben dem offenen Betrag der Knopf **Überweisen …**. Er zeigt einen Giro-Code. Sind mehrere Überweisungen nötig, hat jede ihren eigenen Knopf. Ist nichts offen, gibt es keinen.
+
+1. Beim ersten Mal **Bankverbindung hinterlegen …** wählen und Kontoinhaber und IBAN der Person eintragen, die das Geld bekommt. Möglich sind Konten im SEPA-Raum.
+2. Den Code mit der Banking-App am Telefon scannen, die Angaben prüfen und dort freigeben. BelegBox überweist nichts selbst. Du kannst auch IBAN, Betrag und Verwendungszweck einzeln kopieren oder den Code mit **Bild sichern …** speichern.
+3. Nach der Überweisung **Als bezahlt erfassen …** wählen. Von selbst gilt nichts als bezahlt.
+
+Sind im Monat noch Umsätze offen, weist BelegBox darauf hin, dass der Betrag vorläufig ist. Der Verwendungszweck lautet zum Beispiel „BelegBox Dezember 2026“ und lässt sich ändern. Er erscheint auf beiden Kontoauszügen.
+
+Die Bankverbindung steht auch unter **Einstellungen › Haushalt** bei jeder Person. Ändern kann sie die Person selbst an ihrem Mac oder ein Mac mit vollem Zugang. Alle Geräte des Haushalts bekommen sie verschlüsselt beim Abgleich. Dafür brauchen alle Macs, iPhones und iPads Version 1.2: Aktualisiert sie gemeinsam. Ältere Versionen halten den Abgleich an, sobald eine IBAN hinterlegt ist, und holen nach der Aktualisierung alles nach.
+
+Hat sich die IBAN geändert, seit du auf diesem Gerät zuletzt einen Code benutzt hast, zeigt BelegBox die alte und die neue. Frage persönlich oder am Telefon nach und wähle erst dann **Neue IBAN verwenden**.
+
+Eine Zahlung kannst du auch ohne Giro-Code erfassen: nach der Überweisung ⇧⌘N drücken, **Weiter …** und dann **Speichern** wählen. Teilbeträge sind möglich, auch nach dem Abschluss. Sind mehrere Überweisungen nötig, erfasse jede einzeln.
 
 ### Monat abschließen
 
@@ -155,9 +169,43 @@ Mit **Automatisch suchen** sucht BelegBox täglich, wöchentlich oder monatlich 
 
 Eure Daten bleiben erhalten. In der Fassung aus dem Mac App Store fehlt der Bereich; dort kommen Updates über den App Store.
 
+### Auf Version 1.2 umsteigen
+
+Aktualisiert **alle Macs, iPhones und iPads zusammen**:
+
+1. Alle Belege von den iPhones und iPads senden und alle Geräte noch einmal abgleichen.
+2. Unter **Einstellungen › Sicherung** eine Sicherung auf einem anderen Datenträger anlegen.
+3. Für genügend freien Speicherplatz sorgen. Vor der Umstellung kopiert BelegBox die Datenbank in den Ordner „Sicherungen“.
+4. BelegBox auf allen Geräten aktualisieren. Am Mac stellt der erste Start die Datenbank um. **Danach öffnen ältere Versionen sie nicht mehr.** Zurück geht es nur mit der Sicherung von vorher.
+5. Alle Geräte noch einmal abgleichen und prüfen, ob der Ausgleich stimmt.
+6. Erst jetzt eine [Bankverbindung](#ausgleich-bezahlen) hinterlegen.
+
+Bis alle Geräte aktualisiert sind, gilt:
+
+- Private Teile gemischter Belege sind auf eingeschränkten Macs erst verborgen, wenn alle Macs mit vollem Zugang Version 1.2 haben und abgeglichen sind.
+- Sobald eine Bankverbindung hinterlegt ist, halten Geräte mit einer älteren Version den Abgleich an. Nach der Aktualisierung holen sie alles nach.
+
+Kommst du von Version 1.0, lies auch [Von Version 1.0 umsteigen](#von-version-10-umsteigen).
+
+### Sprache
+
+BelegBox gibt es auf Deutsch, Englisch, Französisch, Spanisch, Italienisch, Türkisch, Polnisch und Niederländisch. Wählen kannst du die Sprache beim ersten Einrichten auf der Seite für das Passwort, später am Mac unter **Einstellungen › Sprache** und am iPhone in den Einstellungen im Abschnitt **Sprache**.
+
+- Ab Werk gilt **Wie das System**. Hat BelegBox keine der Sprachen deines Geräts, erscheint es auf Englisch.
+- Hast du BelegBox schon vor Version 1.2 benutzt, bleibt es deutsch, bis du umstellst.
+- Die Wahl gilt nur für dieses Gerät. Jede Person kann ihre eigene Sprache verwenden; Umsätze, Belege und Ausgleich bleiben dieselben.
+- Die Oberfläche wechselt sofort. Menüs und Dialoge des Systems folgen am Mac nach **Jetzt neu starten**, am iPhone die Abfragen für Kamera und Face ID beim nächsten Start.
+- Ist am Mac noch eine Eingabe oder eine Prüfung im Eingang offen, wechselt BelegBox die Sprache nicht. Schließe sie zuerst ab oder verwirf sie.
+
+Übersetzt werden auch die mitgelieferten Kategorien und die Überschriften in neuen Exporten. Was ihr selbst schreibt, bleibt, wie es ist: Namen, Händler, Notizen und eigene Kategorien. Abgerechnet wird in jeder Sprache in Euro. Beträge erscheinen in der Schreibweise der Sprache; bei der Eingabe gehen für die Cent Komma und Punkt.
+
+**Übersetzt durch KI:** Alle Sprachen außer Deutsch wurden durch KI erzeugt und nicht von Muttersprachlern geprüft. Mit **Übersetzungsfehler melden** unter der Sprachauswahl öffnest du im Browser die [Seite für Meldungen](https://github.com/sunny-ww/belegbox-download/issues) auf GitHub. BelegBox übergibt dabei keine Angaben. GitHub sieht deine Internetadresse, und zum Melden brauchst du dort ein Konto. Meldungen sind öffentlich: Bitte keine echten Namen, Beträge, Belege oder Kontodaten angeben.
+
+**Belege in anderen Sprachen:** Die Belegerkennung ist für deutsche Belege optimiert, egal welche Sprache du wählst. Prüfe bei anderen Belegen Betrag, Datum und Händler. In den anderen Sprachen steht dieser Hinweis auch beim Einlesen; dort lässt er sich ausblenden.
+
 ### Datenschutz und Löschen
 
-Am Mac **Einstellungen › Datenschutz**, am iPhone **Einstellungen › Datenschutz und Löschen** zeigt, wo Daten liegen und wohin Verbindungen gehen. Vor jedem Löschen steht dort, was entfernt wird, was bleibt und welche Folgen das hat:
+Am Mac zeigt **Einstellungen › Datenschutz**, am iPhone **Einstellungen › Datenschutz und Löschen**, wo Daten liegen und wohin Verbindungen gehen. Vor jedem Löschen steht dort, was entfernt wird, was bleibt und welche Folgen das hat:
 
 | Weg | Wird entfernt | Bleibt |
 |---|---|---|
@@ -192,9 +240,11 @@ Unter **Einstellungen › Lizenzen** stehen am Mac und iPhone die Lizenztexte de
 
 ## iPhone
 
+Was hier und in den anderen Kapiteln für das iPhone steht, gilt genauso für ein iPad. Das iPad geht hoch und quer und auch neben einer anderen App; ist genug Platz, stehen Inhalte in zwei Spalten. BelegBox öffnet dort nur ein Fenster.
+
 ### Einrichten
 
-Zuerst das BelegBox-Passwort festlegen und den Wiederherstellungscode aufschreiben, siehe [Sicherheit](#sicherheit). Dann wählen, wem das iPhone gehört, und denselben Dienst wie am Mac einrichten. Das geht auch später: Belege bleiben bis dahin auf dem iPhone. Zum Schluss das iPhone am Mac [freigeben](#neues-gerät-freigeben).
+Auf der ersten Seite kannst du die [Sprache](#sprache) wählen. Dann das BelegBox-Passwort festlegen und den Wiederherstellungscode aufschreiben, siehe [Sicherheit](#sicherheit). Danach wählen, wem das iPhone gehört, und denselben Dienst wie am Mac einrichten. Das geht auch später: Belege bleiben bis dahin auf dem iPhone. Zum Schluss das iPhone am Mac [freigeben](#neues-gerät-freigeben).
 
 Alle Geräte verwenden denselben Ordner. Gehört das iPhone einer anderen Person:
 
@@ -230,6 +280,7 @@ Beide Ansichten zeigen den Stand, den der Mac zuletzt gesendet hat.
 - **Umsätze › Privat** zeigt nur Belege, die ganz dir gehören. Privates von anderen siehst du nie.
 - Ist ein Teil eines Belegs nur für eine Person, steht der Betrag dabei: „Gemeinsamer Teil, dazu 5,00 € nur für Mia“.
 - **Ausgleich** zeigt ab drei Personen zuerst deine Überweisungen. Darunter stehen die der anderen und **Wer trägt wie viel**.
+- **Ausgleich › Überweisen …** zeigt den Giro-Code für deine offene Überweisung. Liegt die Banking-App auf demselben Gerät, nimm **Code teilen …** oder kopiere IBAN, Betrag und Verwendungszweck einzeln. Bekommst du Geld, zeigt hier **Giro-Code für … zeigen** der anderen Person den Code. Bankverbindungen trägst du am Mac ein, ebenso die erledigte Zahlung.
 
 Verwendet der Mac eine neuere Version, bleibt der letzte Stand sichtbar, bis du das iPhone aktualisierst. Fehlen deine privaten Umsätze, aktualisiere BelegBox am Mac und gleiche dort ab.
 
@@ -242,7 +293,7 @@ Zu zweit bleibt alles wie bisher. Ab der dritten Person rechnet BelegBox für je
 Alle Geräte brauchen mindestens Version 1.1, **bevor** ihr eine dritte Person anlegt. Geht so vor:
 
 1. Alle Belege von den iPhones senden und alle Geräte ein letztes Mal abgleichen.
-2. BelegBox auf allen Macs und iPhones auf Version 1.1 aktualisieren. Am Mac stellt der erste Start die Datenbank um und legt vorher selbst eine Sicherung an. Danach öffnet Version 1.0 sie nicht mehr, auch wenn ihr zu zweit bleibt.
+2. BelegBox auf allen Macs, iPhones und iPads auf Version 1.2 aktualisieren, siehe [Auf Version 1.2 umsteigen](#auf-version-12-umsteigen). Am Mac stellt der erste Start die Datenbank um und legt vorher selbst eine Sicherung an. Danach öffnet Version 1.0 sie nicht mehr, auch wenn ihr zu zweit bleibt.
 3. Alle Geräte noch einmal abgleichen und prüfen, ob der Ausgleich stimmt.
 4. Unter **Einstellungen › Sicherung** eine Sicherung auf einem anderen Datenträger anlegen.
 5. Erst jetzt die dritte Person anlegen, siehe unten.
@@ -250,7 +301,7 @@ Alle Geräte brauchen mindestens Version 1.1, **bevor** ihr eine dritte Person a
 
 **Dafür gibt es keinen Weg zurück.** Ab der dritten Person kann Version 1.0 die Daten in der Cloud nicht mehr lesen. Sie hält den Abgleich an und verlangt eine neuere Version. Das bleibt so, auch wenn später wieder nur zwei Personen übrig sind.
 
-Solange ihr zu zweit seid, dürfen Geräte mit 1.0 und 1.1 nebeneinander laufen. Hat jemand einen Artikel eingetragen, brauchen Macs mindestens 1.0.2.
+Solange ihr zu zweit seid und keine Bankverbindung hinterlegt habt, können Geräte mit 1.0, 1.1 und 1.2 vorübergehend nebeneinander abgleichen. Hat jemand einen Artikel eingetragen, brauchen Macs mindestens 1.0.2.
 
 ### Person anlegen
 
@@ -316,7 +367,7 @@ Eine Überweisung kann an jemanden gehen, mit dem du gar nichts gemeinsam gekauf
 
 ### Wer sieht was
 
-Verborgen bleibt nur, was die zahlende Person ganz allein trägt.
+Ganz verborgen bleibt nur ein Umsatz, den die zahlende Person allein trägt.
 
 | Umsatz | Wer ihn sieht |
 |---|---|
@@ -324,12 +375,41 @@ Verborgen bleibt nur, was die zahlende Person ganz allein trägt.
 | Eigene Quote für einen Teil der Familie | alle, auch wer nichts davon trägt |
 | Kim bezahlt etwas nur für Mia | alle |
 | Kim bezahlt etwas nur für sich | nur Kim und Macs mit vollem Zugang |
+| Ein Beleg, teils gemeinsam, teils nur für Kim | auf iPhone und iPad nur der gemeinsame Teil; auf einem eingeschränkten Mac der anderen alle Beträge, aber nicht, was privat war; auf Macs mit vollem Zugang alles |
 
 - **Macs mit vollem Zugang sehen alles**, auch die privaten Belege aller Personen. Gib vollen Zugang nur, wenn das alle wollen.
 - Neue Personen sehen gemeinsame Belege auch aus der Zeit, bevor sie dazukamen: am iPhone und iPad den laufenden Monat und die elf davor. Ein Mac mit eingeschränktem Zugang bekommt alle gemeinsamen Belege, auch ältere.
 - Ist noch unklar, wen ein Umsatz betrifft, erscheint er auf keinem iPhone und auf keinem Mac mit eingeschränktem Zugang.
 - Den Ausgleich mit allen Überweisungen und die Namen sehen alle.
 - Eine eigene Quote von 100 : 0 nur zwischen den ersten beiden Personen gilt auf Macs weiter als gemeinsam, wie in Version 1.0. Soll ein Beleg verborgen sein, wähle **Privat**.
+
+#### Belege, die nur zum Teil privat sind
+
+Beispiel: Kim bezahlt im Supermarkt 100 €. 60 € sind gemeinsam, 40 € sind ein Geschenk und stehen als eigene Position auf „Nur Kim“.
+
+| Gerät | Das ist zu sehen |
+|---|---|
+| iPhone und iPad, auch das von Kim selbst | Händler, Datum und die 60 € mit dem Hinweis „Nur der gemeinsame Teil des Belegs“. Die 40 €, Notiz und Original fehlen. Hat Kim den Beleg selbst am iPhone erfasst, steht er dort zusätzlich weiter unter **Erfassen**. |
+| Mac mit eingeschränktem Zugang einer anderen Person | Händler, Datum, der Gesamtbetrag von 100 €, die 60 € mit Bezeichnung und Kategorie und die 40 € als „Privat“. Bezeichnung und Kategorie der 40 € fehlen, ebenso Artikel, Kategorie und Notiz des Belegs und das Original. |
+| Mac mit eingeschränktem Zugang von Kim selbst | Alles. |
+| Mac mit vollem Zugang | Alles. |
+
+Der Ausgleich rechnet überall nur mit den 60 €. Das Formular am Mac weist auf solche Belege hin.
+
+Gut zu wissen:
+
+- Dasselbe gilt für ignorierte Positionen eines Belegs, den jemand anders bezahlt hat, zum Beispiel Pfand: Der Betrag bleibt sichtbar, Bezeichnung und Begründung nicht.
+- Was jemand für eine andere Person auslegt, gehört zum Ausgleich und bleibt für alle lesbar.
+- Am eingeschränkten Mac lassen sich die privaten Positionen, Artikel, Kategorie, Notiz, Zahler und die Wahl zwischen gemeinsam und privat bei solchen Belegen nicht ändern. Alles andere geht, und nichts Verborgenes geht dabei verloren.
+- Wird der Beleg ganz gemeinsam, kommen Angaben und Original mit dem nächsten Abgleich. Wird ein gemeinsamer Beleg später zum Teil privat, verschwinden sie dort wieder, auch aus dem Verlauf.
+- **Das gilt erst, wenn alle Macs mit vollem Zugang Version 1.2 haben und abgeglichen sind.** Ein älterer schreibt solche Belege weiter vollständig. Schon Geladenes wird beim ersten Abgleich danach entfernt; was jemand schon gelesen oder gesichert hat, holt das nicht zurück.
+
+Sollen auch Händler, Datum und Betrag des Geschenks verborgen bleiben, mach zwei Umsätze daraus:
+
+1. Den Beleg mit dem Original auf 40 € ändern und ganz auf **Privat** stellen.
+2. Die 60 € als neuen gemeinsamen Umsatz erfassen, ohne das Original und ohne Hinweis auf das Geschenk.
+
+Das hilft auch später noch: Mit dem nächsten Abgleich verschwindet der bisherige Beleg vom eingeschränkten Mac. Was die Person schon gesehen oder gesichert hat, holt das nicht zurück.
 
 ### Wenn jemand austritt
 
@@ -479,18 +559,19 @@ Für einen Mac gibt es zwei Umfänge:
 
 | Umfang | Das bekommt der Mac |
 |---|---|
-| Nur gemeinsame Belege und eigene private | Gemeinsame Umsätze samt Belegen und die privaten seiner Person. Für private Belege der anderen fehlen ihm die Schlüssel. |
+| Nur gemeinsame Belege und eigene private | Gemeinsame Umsätze samt Belegen und die privaten seiner Person. Für ganz private Belege der anderen fehlen ihm die Schlüssel. |
 | Alles, auch die privaten Belege aller Personen | Den vollen Bestand. |
 
 Für den eingeschränkten Mac gilt:
 
+- Ist ein Beleg nur zum Teil privat, zeigt er alle Beträge, aber nicht die Angaben zum privaten Teil und nicht das Original. Das iPhone zeigt nur den gemeinsamen Teil, siehe [Beispiel](#belege-die-nur-zum-teil-privat-sind).
 - Sein Bestand muss bei der Anfrage leer sein. Der Umfang lässt sich später nicht ändern; dafür den Zugang beenden, BelegBox dort leer einrichten und neu freigeben.
 - Die ersten Daten kommen, sobald ein Mac mit vollem Zugang das nächste Mal abgeglichen hat.
 - Machst du einen gemeinsamen Beleg später privat, verschwindet er dort mit dem nächsten Abgleich, samt Original. Sicherungen, Exporte und was die Person schon gesehen hat, holt das nicht zurück.
 - Enthält ein Dokument auch private Zeilen einer anderen Person, etwa ein Kontoauszug, erscheinen dort nur die gemeinsamen Umsätze, ohne das Original.
 - Namen, Personen, Farben und Aufteilungen ändern, Monate abschließen und wieder öffnen, Geräte freigeben und den Haushalt auflösen geht nur an einem Mac mit vollem Zugang.
 
-**Ein Mac mit vollem Zugang sieht die privaten Belege aller Personen.** Er ist nie vorausgewählt; du musst ihn bewusst wählen. Aktualisiert zuerst alle Macs, bevor ihr einen eingeschränkt freigebt. Ein iPhone sieht nur gemeinsame Umsätze, die ganz privaten seiner Person, den Ausgleich und die eigenen Einreichungen. Eine andere Person in den Einstellungen zu wählen, öffnet keine weiteren Daten.
+**Ein Mac mit vollem Zugang sieht die privaten Belege aller Personen.** Er ist nie vorausgewählt; du musst ihn bewusst wählen. Aktualisiert zuerst alle Macs, bevor ihr einen eingeschränkt freigebt. Ein iPhone sieht nur gemeinsame Umsätze, bei teils privaten Belegen nur den gemeinsamen Teil, die ganz privaten seiner Person, den Ausgleich und die eigenen Einreichungen. Eine andere Person in den Einstellungen zu wählen, öffnet keine weiteren Daten.
 
 ### Verlorenes Gerät entziehen
 
@@ -604,7 +685,7 @@ Touch ID und Face ID ersetzen Passwort und Code nicht. **Niemand kann verlorene 
 | „Eine andere BelegBox verwendet diesen Bestand gerade“ | Das andere BelegBox beenden und erneut versuchen. |
 | „Die Schlüsseldatei dieses Geräts ist beschädigt.“ | Mac: auf der Sperrseite **Sicherung wählen …** und mit dem damaligen Passwort oder Code einsetzen. Danach gilt dieses Passwort. Den Datenordner vorher nicht löschen. |
 | „Eine verschlüsselte Datei ist verändert, vertauscht oder gehört zu einem anderen Schlüssel.“ | Nichts löschen. Prüfen, wer Zugang zur Cloud hat, und die Datei dort aus dem Versionsverlauf zurückholen. |
-| „In der Cloud liegen Daten einer neueren Version von BelegBox.“ | BelegBox auf diesem Mac aktualisieren. Bis dahin ruht hier der Abgleich, eigene Änderungen warten. Das passiert mit Version 1.0.0 und 1.0.1, sobald ein anderes Gerät einen Artikel eingetragen hat, und mit jeder Version vor 1.1, sobald eine dritte Person angelegt ist. Verloren geht nichts. |
+| „In der Cloud liegen Daten einer neueren Version von BelegBox.“ | BelegBox auf diesem Mac aktualisieren. Bis dahin ruht hier der Abgleich, eigene Änderungen warten. Das passiert mit Version 1.0.0 und 1.0.1, sobald ein anderes Gerät einen Artikel eingetragen hat, mit jeder Version vor 1.1, sobald eine dritte Person angelegt ist, und mit jeder Version vor 1.2, sobald eine Bankverbindung hinterlegt ist. Verloren geht nichts. |
 | Der Vergleichscode passt nicht, obwohl er richtig abgetippt ist | Seit der Anfrage kam eine Person dazu, trat eine aus oder wurde ein Gerät entzogen. Auf dem neuen Gerät neu anfragen. |
 | Eine Person lässt sich nicht anlegen | Alle fünf Plätze sind belegt, der Name ist vergeben oder ein Monat ab dem Beginn ist abgeschlossen. Wer in diesem Jahr ausgetreten ist, belegt noch einen Platz. Du kannst ihn [vorher frei machen](#ausgetretene-entfernen). |
 | Ihr habt plötzlich mehr als fünf Personen | Zwei Macs haben gleichzeitig jemanden angelegt. Es geht nichts verloren. Entscheidet, wer wieder austritt. |
@@ -612,4 +693,5 @@ Touch ID und Face ID ersetzen Passwort und Code nicht. **Niemand kann verlorene 
 | In der Cloud fehlen Daten | Dort aus dem Papierkorb zurückholen oder am Mac „Bestand ergänzen …“ wählen. |
 | „Auf diesem Mac fehlt eine Änderung, die ein anderer Mac schon kennt.“ | BelegBox auf allen anderen Macs öffnen und abgleichen. „Bestand ergänzen …“ nur, wenn die Änderung endgültig verloren ist. |
 | Die Datenbank lässt sich nicht öffnen | BelegBox verändert sie nicht und zeigt den Speicherort. Dort liegt auch der Ordner „Sicherungen“. |
+| Menüs oder Dialoge erscheinen noch in der alten Sprache | BelegBox beenden und wieder öffnen. |
 | Das iPhone zeigt keine Daten | Am Mac den Abgleich einschalten und „Jetzt abgleichen“ wählen. |
