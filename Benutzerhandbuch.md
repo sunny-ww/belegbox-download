@@ -677,7 +677,7 @@ Touch ID und Face ID ersetzen Passwort und Code nicht. **Niemand kann verlorene 
 | Der Monat lässt sich nicht abschließen | Die Prüfliste nennt jedes Hindernis. Ein Klick führt dorthin. |
 | Der Abgleich meldet falsche Zugangsdaten | Nextcloud: ein neues App-Passwort anlegen und in BelegBox eintragen. |
 | Der iCloud-Ordner ist nicht erreichbar | In den Einstellungen den Ordner noch einmal auswählen. Am Gerät muss iCloud Drive eingeschaltet sein. |
-| Mit iCloud Drive hängt der Abgleich oder es fehlen Daten | Den BelegBox-Ordner auf jedem Mac im Finder mit der rechten Maustaste anklicken, **Laden und behalten** wählen und danach erneut abgleichen. iCloud hält die Dateien dann ständig auf diesem Mac bereit. |
+| Mit iCloud Drive hängt der Abgleich oder es fehlen Daten | Mac: den BelegBox-Ordner im Finder mit der rechten Maustaste anklicken und **Laden und behalten** wählen. iPhone und iPad: in der App „Dateien“ lange auf den Ordner drücken und **Laden und behalten** wählen. Das auf jedem Gerät einschalten und danach erneut abgleichen. iCloud hält die Dateien dann ständig auf dem Gerät bereit. |
 | „Zu viele Fehlversuche.“ | Die angezeigte Zeit warten. Es wird nichts gelöscht, ein Neustart verkürzt die Zeit nicht. |
 | „Der Code gehört nicht zu diesem Gerät.“ | Jedes Gerät hat einen eigenen Code. Nach einem neuen Code gilt der alte nur noch für ältere Sicherungen. |
 | „Fingerabdrücke oder Gesicht wurden auf diesem Gerät geändert.“ | Passwort eingeben und Touch ID oder Face ID unter Einstellungen › Sicherheit neu einschalten. |
