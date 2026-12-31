@@ -39,7 +39,7 @@ Liegt auf dem Mac noch ein Bestand einer früheren Fassung, stellt BelegBox ihn 
 
 ### Übersicht
 
-Oben steht der Ausgleich des Monats. „Wie berechnet?“ zeigt den Rechenweg. Darunter stehen offene Prüffälle, erwartete wiederkehrende Umsätze, Verlauf, Kategorien und die letzten Umsätze.
+Oben steht der Ausgleich des Monats. „Wie berechnet?“ zeigt den Rechenweg. **Kosten je Person** zeigt, wer was bezahlt hat und insgesamt trägt. „Davon nur …“ sind Belege, die alle sehen, die aber eine Person allein trägt. Private Belege zählen in den Gesamtausgaben nicht mit; ihre Summe siehst nur du. Jeder Beleg wird für sich auf den Cent geteilt. Bei vielen Belegen kann die Summe deshalb um einige Cent von der Teilung des Gesamtbetrags abweichen. Darunter stehen offene Prüffälle, erwartete wiederkehrende Umsätze, Verlauf, Kategorien und die letzten Umsätze.
 
 ### Belege einlesen
 
@@ -113,7 +113,13 @@ Eine Zahlung kannst du auch ohne Giro-Code erfassen: nach der Überweisung ⇧�
 2. **Monat abschließen …** wählen und bestätigen. Danach sind die Umsätze des Monats geschützt.
 3. Für Korrekturen den Monat mit einer Begründung wieder öffnen. Beim nächsten Abschluss entsteht eine neue Version, ältere bleiben vergleichbar. Beim Öffnen werden auch zurückgestellte Korrekturen aus dem Abgleich wirksam.
 
+### Währung
+
+Unter **Einstellungen › Währung** wählst du die Währung für den ganzen Haushalt. Das geht nur an einem Mac mit vollem Zugang. Gibt es schon Beträge, ändert sich nur das Zeichen, nicht die Zahl: BelegBox rechnet nie um. Nach dem ersten Abschluss oder der ersten Zahlung steht die Währung fest. Aktualisiert vorher alle Geräte auf 1.2.1, denn ältere Versionen halten nach dem Wechsel an. Den Giro-Code gibt es nur bei Euro. Belege in einer anderen Währung kommen zur Prüfung.
+
 ### Exportieren
+
+Unter **Einstellungen › Export** wählst du einen Standardordner. „Speichern unter …“ beginnt dann dort. Die Auswahl gilt nur auf diesem Mac.
 
 Unter **Abschlüsse** „Exportieren“ wählen und das Format bestimmen:
 
@@ -145,7 +151,7 @@ Jede Sicherung ist verschlüsselt, ein eigenes Passwort dafür gibt es nicht meh
 
 Unter **Einstellungen › Sicherung** zusätzlich regelmäßig mit **Sicherung erstellen …** eine Sicherung auf einem anderen Datenträger anlegen. Sie öffnet mit dem BelegBox-Passwort oder dem Wiederherstellungscode, die beim Erstellen galten. **Ohne beides ist sie nicht lesbar.**
 
-Zum Wiederherstellen **Sicherungsdatei wählen …** und danach **Prüfen**. BelegBox zeigt, was die Datei enthält. Erst **Bestand ersetzen** tauscht den Bestand aus. Der bisherige bleibt unter „Bestand vor Wiederherstellungen“ erhalten. Sicherungen dieses Macs brauchen keine Eingabe. Ältere Sicherungen mit eigenem Passwort öffnen weiter mit diesem Passwort.
+Zum Wiederherstellen **Sicherungsdatei wählen …** und danach **Prüfen**. BelegBox zeigt, was die Datei enthält. Erst **Bestand ersetzen** tauscht den Bestand aus. Der bisherige bleibt unter „Bestand vor Wiederherstellungen“ erhalten. Ein eingeschränkter Mac entfernt ihn, sobald ein Abgleich darin enthaltene private Angaben anderer verbirgt. Sicherungen dieses Macs brauchen keine Eingabe. Ältere Sicherungen mit eigenem Passwort öffnen weiter mit diesem Passwort.
 
 Liegen noch unverschlüsselte Sicherungen einer früheren Fassung auf dem Mac, weist BelegBox darauf hin. **Jetzt verschlüsseln** wandelt sie um. Kopien auf anderen Laufwerken und in Time Machine bleiben lesbar.
 
@@ -155,7 +161,7 @@ Unter **Einstellungen › Abgleich** iCloud Drive oder Nextcloud einrichten. All
 
 Ist eine Datei in der Cloud verändert, vertauscht oder unlesbar, hält BelegBox den Abgleich an und überschreibt nichts.
 
-Haben zwei Macs denselben Umsatz gleichzeitig geändert, zeigt BelegBox beide Fassungen nebeneinander. Bis zur Entscheidung zählt der Umsatz nicht.
+Haben zwei Macs denselben Umsatz gleichzeitig geändert, zeigt BelegBox beide Fassungen nebeneinander. Bis zur Entscheidung zählt der Umsatz nicht. „Unstimmige Fassung“ heißt: Die Angaben eines anderen Geräts passen nicht zusammen. Dann gilt weiter der bisherige Stand. Übernimmst du die andere Fassung, steht der Umsatz unter „Zu prüfen“.
 
 Fehlen in der Cloud Daten, die schon übertragen waren, hält BelegBox den Abgleich an. Hole sie beim Anbieter aus dem Papierkorb zurück, oder wähle „Bestand ergänzen …“, um den Stand dieses Macs erneut zu übertragen.
 
@@ -201,7 +207,7 @@ BelegBox gibt es auf Deutsch, Englisch, Französisch, Spanisch, Italienisch, Tü
 
 **Übersetzt durch KI:** Alle Sprachen außer Deutsch wurden durch KI erzeugt und nicht von Muttersprachlern geprüft. Mit **Übersetzungsfehler melden** unter der Sprachauswahl öffnest du im Browser die [Seite für Meldungen](https://github.com/sunny-ww/belegbox-download/issues) auf GitHub. BelegBox übergibt dabei keine Angaben. GitHub sieht deine Internetadresse, und zum Melden brauchst du dort ein Konto. Meldungen sind öffentlich: Bitte keine echten Namen, Beträge, Belege oder Kontodaten angeben.
 
-**Belege in anderen Sprachen:** Die Belegerkennung ist für deutsche Belege optimiert, egal welche Sprache du wählst. Prüfe bei anderen Belegen Betrag, Datum und Händler. In den anderen Sprachen steht dieser Hinweis auch beim Einlesen; dort lässt er sich ausblenden.
+**Belege in anderen Sprachen:** Unter **Einstellungen › Sprache** legst du bei „Sprachen der Belege“ fest, in welchen Sprachen BelegBox Belege liest. Das gilt je Gerät und unabhängig von der Sprache der Oberfläche. Am genauesten ist die Erkennung bei deutschen Belegen; prüfe bei anderen Betrag, Datum und Händler. Ist ein Datum wie 03/04/2026 nicht eindeutig, trägst du es selbst ein.
 
 ### Datenschutz und Löschen
 
@@ -216,7 +222,7 @@ Am Mac zeigt **Einstellungen › Datenschutz**, am iPhone **Einstellungen › Da
 
 Lege vor dem Auflösen eine Sicherung an einem anderen Ort an und beende BelegBox auf den anderen Geräten. Zur Bestätigung musst du „auflösen“ eingeben. Papierkorb und ältere Fassungen beim Cloud-Anbieter leerst du selbst.
 
-Herausgeber, Kontakt und Datenschutzerklärung sind dort noch nicht hinterlegt.
+Datenschutzerklärung und Kontakt öffnen die Download-Seite auf GitHub. Meldungen sind dort öffentlich: Gib keine echten Namen, Beträge, Belege oder Kontodaten an.
 
 Am iPhone speichert **Daten exportieren …** im selben Bereich Belege und letzten Stand als ZIP-Datei in einen Ordner deiner Wahl. Auch diese Datei ist nicht verschlüsselt und entsteht erst nach deiner Bestätigung.
 
@@ -276,9 +282,9 @@ Bei einem Umsatz von Hand sind Betrag, Händler und Datum nötig; als Datum steh
 
 Beide Ansichten zeigen den Stand, den der Mac zuletzt gesendet hat.
 
-- **Umsätze › Gemeinsam** zeigt alle gemeinsamen Umsätze. Trägst du nichts davon, steht dort zum Beispiel „Betrifft dich nicht“.
+- **Umsätze › Gemeinsam** zeigt oben die Gesamtausgaben, dieselbe Zahl wie am Mac, und darunter alle Umsätze, die jeder sieht. Belege, die eine Person allein trägt, sind mit „Nur für …“ gekennzeichnet. Trägst du nichts davon, steht dort zum Beispiel „Betrifft dich nicht“.
 - **Umsätze › Privat** zeigt nur Belege, die ganz dir gehören. Privates von anderen siehst du nie.
-- Ist ein Teil eines Belegs nur für eine Person, steht der Betrag dabei: „Gemeinsamer Teil, dazu 5,00 € nur für Mia“.
+- Ist ein Teil eines Belegs nur für eine Person, steht der Betrag dabei: „Darin 5,00 € nur für Mia“.
 - **Ausgleich** zeigt ab drei Personen zuerst deine Überweisungen. Darunter stehen die der anderen und **Wer trägt wie viel**.
 - **Ausgleich › Überweisen …** zeigt den Giro-Code für deine offene Überweisung. Liegt die Banking-App auf demselben Gerät, nimm **Code teilen …** oder kopiere IBAN, Betrag und Verwendungszweck einzeln. Bekommst du Geld, zeigt hier **Giro-Code für … zeigen** der anderen Person den Code. Bankverbindungen trägst du am Mac ein, ebenso die erledigte Zahlung.
 
@@ -677,7 +683,7 @@ Touch ID und Face ID ersetzen Passwort und Code nicht. **Niemand kann verlorene 
 | Der Monat lässt sich nicht abschließen | Die Prüfliste nennt jedes Hindernis. Ein Klick führt dorthin. |
 | Der Abgleich meldet falsche Zugangsdaten | Nextcloud: ein neues App-Passwort anlegen und in BelegBox eintragen. |
 | Der iCloud-Ordner ist nicht erreichbar | In den Einstellungen den Ordner noch einmal auswählen. Am Gerät muss iCloud Drive eingeschaltet sein. |
-| Mit iCloud Drive hängt der Abgleich oder es fehlen Daten | Mac: den BelegBox-Ordner im Finder mit der rechten Maustaste anklicken und **Laden und behalten** wählen. iPhone und iPad: in der App „Dateien“ lange auf den Ordner drücken und **Laden und behalten** wählen. Das auf jedem Gerät einschalten und danach erneut abgleichen. iCloud hält die Dateien dann ständig auf dem Gerät bereit. |
+| Mit iCloud Drive hängt der Abgleich oder es fehlen Daten | Mac: den BelegBox-Ordner im Finder mit der rechten Maustaste anklicken und **Laden und behalten** wählen. iPhone und iPad: in der App „Dateien“ lange auf den Ordner drücken und **Laden und behalten** wählen. Das auf jedem Gerät einschalten und danach erneut abgleichen. iCloud hält die Dateien dann ständig auf dem Gerät bereit. Steht dort „Wartet auf die Cloud“, lädt iCloud den Ordner noch. Der Abgleich läuft danach von selbst weiter. |
 | „Zu viele Fehlversuche.“ | Die angezeigte Zeit warten. Es wird nichts gelöscht, ein Neustart verkürzt die Zeit nicht. |
 | „Der Code gehört nicht zu diesem Gerät.“ | Jedes Gerät hat einen eigenen Code. Nach einem neuen Code gilt der alte nur noch für ältere Sicherungen. |
 | „Fingerabdrücke oder Gesicht wurden auf diesem Gerät geändert.“ | Passwort eingeben und Touch ID oder Face ID unter Einstellungen › Sicherheit neu einschalten. |

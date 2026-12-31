@@ -26,7 +26,9 @@ Die App für iPhone und iPad ist fertig und wird gerade abschließend getestet. 
 - Personen kommen ab einem offenen Monat dazu oder treten aus; frühere Monate bleiben unverändert
 - Eigene Farbe für jede Person, am Mac aus zehn Farben wählbar
 - Ausgaben, Rückerstattungen und Stornos erfassen und nach eurer Quote aufteilen; am Monatsende steht fest, wer wem wie viel überweist
-- PDF, Fotos, Bildschirmfotos aus dem Bankprogramm, CSV und Excel einlesen, mit Texterkennung auf dem Mac und Prüfung vor der Übernahme; die Erkennung ist für deutsche Belege optimiert
+- PDF, Fotos, Bildschirmfotos aus dem Bankprogramm, CSV und Excel einlesen, mit Texterkennung auf dem Mac und Prüfung vor der Übernahme; Belege in acht Sprachen, am genauesten auf Deutsch
+- Kosten je Person: wer was bezahlt hat und wie viel jede Person insgesamt trägt
+- Euro oder eine andere Währung mit zwei Nachkommastellen für den ganzen Haushalt; BelegBox rechnet nie um
 - Hinweise auf mögliche Doppelbuchungen
 - Private und gemeinsame Belege, auf Wunsch ein eingeschränkter Zugang für die Macs der anderen Personen
 - Monatsabschluss, Auswertungen und Export als Excel-Datei, CSV oder Archiv
@@ -54,7 +56,9 @@ Alles Weitere steht im [Benutzerhandbuch](Benutzerhandbuch.md), auch auf [Englis
 
 **Updates:** *BelegBox → Nach Updates suchen …* oder *Einstellungen → Updates*. Dort lässt sich auch eine automatische Suche einschalten (täglich, wöchentlich oder monatlich); ab Werk ist sie aus. Bei mehreren Macs bitte alle zusammen aktualisieren.
 
-**Auf 1.2:** Aktualisiert alle Macs, iPhones und iPads zusammen. Legt vorher eine Sicherung an und sorgt für genügend freien Speicherplatz. Der erste Start am Mac stellt die Datenbank um, danach öffnen ältere Versionen sie nicht mehr. Hinterlegt eine IBAN erst, wenn alle Geräte 1.2 haben. Die Schritte stehen im [Benutzerhandbuch](Benutzerhandbuch.md#auf-version-12-umsteigen).
+**Auf 1.2.1:** Aktualisiert alle Macs, iPhones und iPads zusammen, sonst zeigen sie weiter verschiedene Gesamtausgaben. Aktualisiert vor allem Macs mit eingeschränktem Zugang bald: 1.2.1 schließt dort mehrere Lücken beim Schutz privater Angaben.
+
+**Von 1.1 oder älter:** Aktualisiert alle Macs, iPhones und iPads zusammen. Legt vorher eine Sicherung an und sorgt für genügend freien Speicherplatz. Der erste Start am Mac stellt die Datenbank um, danach öffnen ältere Versionen sie nicht mehr. Hinterlegt eine IBAN erst, wenn alle Geräte 1.2 haben. Die Schritte stehen im [Benutzerhandbuch](Benutzerhandbuch.md#auf-version-12-umsteigen).
 
 **Von 1.0:** Bevor ihr eine dritte Person anlegt, müssen alle Geräte mindestens Version 1.1 haben und abgeglichen sein. Das lässt sich nicht rückgängig machen, siehe [Benutzerhandbuch](Benutzerhandbuch.md#von-version-10-umsteigen).
 
@@ -66,7 +70,7 @@ Alles Weitere steht im [Benutzerhandbuch](Benutzerhandbuch.md), auch auf [Englis
 
 BelegBox gibt es auf Deutsch, Englisch, Französisch, Spanisch, Italienisch, Türkisch, Polnisch und Niederländisch. Alle Sprachen außer Deutsch wurden durch KI erzeugt und nicht von Muttersprachlern geprüft. Hast du einen Fehler gefunden? Bitte melde ihn als [Issue](https://github.com/sunny-ww/belegbox-download/issues). Issues sind öffentlich: Bitte keine echten Namen, Beträge, Belege oder Kontodaten angeben.
 
-Umschalten: *Einstellungen → Sprache*. Die Belegerkennung ist für deutsche Belege optimiert. Bei Belegen in anderen Sprachen prüfe bitte Betrag, Datum und Händler.
+Umschalten: *Einstellungen → Sprache*. Dort legst du auch fest, in welchen Sprachen BelegBox Belege liest. Am genauesten ist die Erkennung bei deutschen Belegen; bei anderen prüfe bitte Betrag, Datum und Händler.
 
 ### English
 
