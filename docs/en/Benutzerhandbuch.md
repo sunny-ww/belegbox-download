@@ -679,6 +679,7 @@ Touch ID and Face ID do not replace the password and code. **Nobody can recover 
 | The month cannot be closed | The checklist names every obstacle. A click takes you there. |
 | Sync reports wrong login details | Nextcloud: create a new app password and enter it in BelegBox. |
 | The iCloud folder cannot be reached | Choose the folder again in the settings. iCloud Drive must be turned on for the device. |
+| Sync with iCloud Drive is stuck or data is missing | On each Mac, right-click the BelegBox folder in the Finder, choose **Keep Downloaded** and then sync again. iCloud then always keeps the files on this Mac. |
 | “Too many failed attempts.” | Wait for the time shown. Nothing is deleted; a restart does not shorten the time. |
 | “The code does not belong to this device.” | Each device has its own code. After a new code has been created, the old one only works for older backups. |
 | “The fingerprints or face on this device have been changed.” | Enter the password and turn on Touch ID or Face ID again under Settings › Security. |
