@@ -1,12 +1,12 @@
-# Benutzerhandbuch – BelegBox 1.0
+# Benutzerhandbuch – BelegBox 1.1
 
 Installation und Update stehen in der [Übersicht](README.md). Die App für iPhone und iPad ist fertig und wird nach dem abschließenden Test veröffentlicht.
 
-> Der Abgleich ist bisher vor allem mit automatischen Tests geprüft. Lege regelmäßig eine Sicherung an einem anderen Ort an.
+> Der Abgleich und die Familie mit mehr als zwei Personen sind bisher vor allem mit automatischen Tests geprüft. Lege regelmäßig eine Sicherung an einem anderen Ort an.
 
 ## So funktioniert die Abrechnung
 
-Ihr erfasst gemeinsame Ausgaben und wer sie bezahlt hat. BelegBox teilt jede Ausgabe nach eurer Quote und zeigt am Monatsende, wer wem wie viel überweist. BelegBox löst nie selbst eine Überweisung aus.
+Ihr erfasst gemeinsame Ausgaben und wer sie bezahlt hat, zu zweit oder als [Familie mit bis zu fünf Personen](#familie-mit-bis-zu-fünf-personen). BelegBox teilt jede Ausgabe nach eurer Quote und zeigt am Monatsende, wer wem wie viel überweist. BelegBox löst nie selbst eine Überweisung aus.
 
 Ein Umsatz zählt erst, wenn Betrag, Zahler und Monat feststehen und kein Verdacht auf eine Doppelbuchung offen ist. Bis dahin steht er unter „Zu prüfen“.
 
@@ -16,9 +16,15 @@ Ein Umsatz zählt erst, wenn Betrag, Zahler und Monat feststehen und kein Verdac
 
 Zuerst das BelegBox-Passwort festlegen und den Wiederherstellungscode aufschreiben, siehe [Sicherheit](#sicherheit).
 
-Danach Namen und Aufteilung eintragen, zum Beispiel 60 %, und den Monat wählen, ab dem sie gilt. Mit **Einrichten** abschließen. Beides lässt sich in den Einstellungen ändern. Eine neue Aufteilung gilt ab einem Monat, frühere Monate bleiben unverändert.
+Danach fragt BelegBox, wie du beginnen möchtest:
 
-Hast du schon eine Sicherung, wähle an dieser Stelle **Stattdessen eine Sicherung wiederherstellen …**, siehe [Sicherung auf einem neuen Gerät öffnen](#sicherung-auf-einem-neuen-gerät-öffnen). Liegt auf dem Mac noch ein Bestand einer früheren Fassung, stellt BelegBox ihn nach der Codeprobe um, siehe [Vorhandene Daten umstellen](#vorhandene-daten-umstellen).
+- **Neuen Haushalt einrichten**, wenn ihr BelegBox zum ersten Mal nutzt.
+- **Mit vorhandenem Haushalt verbinden**, wenn BelegBox schon auf einem anderen Mac läuft. Namen und Aufteilung fragt BelegBox dann nicht ab; sie kommen vom Haushalt, siehe [Neues Gerät freigeben](#neues-gerät-freigeben).
+- **Stattdessen eine Sicherung wiederherstellen …**, siehe [Sicherung auf einem neuen Gerät öffnen](#sicherung-auf-einem-neuen-gerät-öffnen).
+
+Für einen neuen Haushalt zwei bis fünf Namen und die Aufteilung eintragen, zum Beispiel 60 % und 40 %, und den Monat wählen, ab dem sie gilt. Mit **Einrichten** abschließen. Beides lässt sich in den Einstellungen ändern. Eine neue Aufteilung gilt ab einem Monat, frühere Monate bleiben unverändert.
+
+Liegt auf dem Mac noch ein Bestand einer früheren Fassung, stellt BelegBox ihn nach der Codeprobe um, siehe [Vorhandene Daten umstellen](#vorhandene-daten-umstellen).
 
 ### Übersicht
 
@@ -60,8 +66,8 @@ Ein Kassenbon kann mehrere Positionen haben, jede mit eigener Kategorie und Auft
 | Aufteilung | Bedeutung |
 |---|---|
 | Gemeinsam | nach eurer Monatsquote |
-| Eigene Quote | abweichende Aufteilung für diese Position |
-| Nur Person 1, Nur Person 2 (eure Namen) | gehört einer Person allein |
+| Eigene Quote, ab drei Personen „Eigene Quote oder nur einige“ | abweichende Aufteilung für diese Position, auch nur für einen Teil der Familie |
+| Nur Alex, Nur Kim, Nur Mia (eure Namen) | gehört einer Person allein |
 | Ignorieren | zählt nicht, mit Begründung |
 
 Mit **Gemeinsam** oder **Privat** legst du den ganzen Beleg fest, im Umsatzformular ebenso wie in der Prüfansicht, dort auch für mehrere Zeilen zusammen. Privat gehört nur der Person, die bezahlt hat, und ändert den Ausgleich nicht. Dafür muss feststehen, wer bezahlt hat; wechselt der Zahler, gehört der Beleg der neuen Person. Sind nur einzelne Positionen privat, bleibt der Beleg gemeinsam.
@@ -76,12 +82,12 @@ Der Monat ergibt sich in dieser Reihenfolge: von Hand gewählt, Wertstellung, Be
 
 ### Ausgleich bezahlen
 
-Nach der Überweisung mit ⇧⌘N die Zahlung erfassen. Teilbeträge sind möglich, auch nach dem Abschluss.
+Nach der Überweisung mit ⇧⌘N die Zahlung erfassen: **Weiter …**, dann **Speichern**. Teilbeträge sind möglich, auch nach dem Abschluss. Sind mehrere Überweisungen nötig, erfasse jede einzeln.
 
 ### Monat abschließen
 
 1. **Abschlüsse** öffnen und die Prüfliste abarbeiten.
-2. **Monat abschließen** wählen. Danach sind die Umsätze des Monats geschützt.
+2. **Monat abschließen …** wählen und bestätigen. Danach sind die Umsätze des Monats geschützt.
 3. Für Korrekturen den Monat mit einer Begründung wieder öffnen. Beim nächsten Abschluss entsteht eine neue Version, ältere bleiben vergleichbar. Beim Öffnen werden auch zurückgestellte Korrekturen aus dem Abgleich wirksam.
 
 ### Exportieren
@@ -96,7 +102,7 @@ Unter **Abschlüsse** „Exportieren“ wählen und das Format bestimmen:
 
 Die letzte Wahl bleibt gespeichert. Vor dem Abschluss ist die Datei als Entwurf gekennzeichnet. Exporte sind nicht verschlüsselt, siehe [Unverschlüsselt exportieren](#unverschlüsselt-exportieren).
 
-**Exportierte Dateien sind nicht verschlüsselt.** BelegBox weist bei jedem Export darauf hin und schreibt erst, wenn du **Unverschlüsselt speichern** wählst. Liegt das Ziel in einem Cloud-Ordner, steht das eigens dabei. In den Abgleichordner von BelegBox lässt sich nicht exportieren.
+BelegBox weist bei jedem Export darauf hin und schreibt erst, wenn du **Unverschlüsselt speichern** wählst. Liegt das Ziel in einem Cloud-Ordner, steht das eigens dabei. In den Abgleichordner von BelegBox lässt sich nicht exportieren.
 
 Auch **In anderer App öffnen** bei einem Beleg legt eine unverschlüsselte Kopie an und fragt deshalb vorher nach. BelegBox löscht sie nach etwa zehn Minuten, beim Sperren und beim Beenden. Was das andere Programm daraus speichert, bleibt. In BelegBox selbst siehst du das Original ohne diese Kopie.
 
@@ -126,7 +132,7 @@ Unter **Einstellungen › Abgleich** iCloud Drive oder Nextcloud einrichten. All
 
 Ist eine Datei in der Cloud verändert, vertauscht oder unlesbar, hält BelegBox den Abgleich an und überschreibt nichts.
 
-Haben beide Macs denselben Umsatz gleichzeitig geändert, zeigt BelegBox beide Fassungen nebeneinander. Bis zur Entscheidung zählt der Umsatz nicht.
+Haben zwei Macs denselben Umsatz gleichzeitig geändert, zeigt BelegBox beide Fassungen nebeneinander. Bis zur Entscheidung zählt der Umsatz nicht.
 
 Fehlen in der Cloud Daten, die schon übertragen waren, hält BelegBox den Abgleich an. Hole sie beim Anbieter aus dem Papierkorb zurück, oder wähle „Bestand ergänzen …“, um den Stand dieses Macs erneut zu übertragen.
 
@@ -181,24 +187,188 @@ Unter **Einstellungen › Lizenzen** stehen am Mac und iPhone die Lizenztexte de
 
 Zuerst das BelegBox-Passwort festlegen und den Wiederherstellungscode aufschreiben, siehe [Sicherheit](#sicherheit). Dann wählen, wem das iPhone gehört, und denselben Dienst wie am Mac einrichten. Das geht auch später: Belege bleiben bis dahin auf dem iPhone. Zum Schluss das iPhone am Mac [freigeben](#neues-gerät-freigeben).
 
-Alle Geräte verwenden denselben Ordner. Gehört das iPhone der zweiten Person, gib ihr den Ordner vorher in der Cloud frei, mit Schreibrecht. Am iPhone wählt sie ihn einmal aus; ihren Bereich darin findet BelegBox selbst.
+Alle Geräte verwenden denselben Ordner. Gehört das iPhone einer anderen Person:
+
+1. Gib ihr den Ordner in der Cloud frei, mit Schreibrecht.
+2. Am iPhone wählt sie den Ordner aus und tippt auf **Prüfen und verbinden**. Ihren Bereich darin findet BelegBox selbst.
+
+Person 1 und 2 sind die ersten beiden im Haushalt. Für jede weitere Person gilt außerdem:
+
+- Lege sie zuerst [am Mac an](#person-anlegen) und gleiche dort ab.
+- Am iPhone wählt sie bei **Wem gehört dieses iPhone?** die Karte **Weitere Person**.
+- Sie muss sich sofort verbinden. „Später einrichten“ gibt es dafür nicht.
+
+Fragt BelegBox **Welche Ordner gehören dir?**, steht das passende Kennzeichen am Mac unter **Einstellungen › Geräte** neben dem Namen. Gehört der gewählte Ordner jemand anderem, fragt das iPhone nach, bevor es etwas speichert.
 
 ### Belege senden
 
 - **Beleg scannen** nimmt auch mehrere Seiten auf.
 - **Foto oder PDF auswählen** nimmt vorhandene Dateien.
+- **Umsatz von Hand eingeben** erfasst eine Ausgabe, zu der es keinen Beleg gibt.
 - In anderen Apps **Teilen** und dann BelegBox wählen. Auch hier musst du mit Face ID, Touch ID oder dem Passwort entsperren. Der Wiederherstellungscode geht nur in der App. BelegBox muss vorher einmal eingerichtet sein.
 
-Betrag, Händler und Datum werden vorgeschlagen. Den Artikel kannst du selbst dazuschreiben. Beim Teilen gibt es keine Vorschläge, dort liest erst der Mac den Beleg. Ob der Beleg gemeinsam oder privat ist, wählst du vor dem Senden. Ohne Netz wird später gesendet.
+Betrag, Händler und Datum werden vorgeschlagen. Den Artikel kannst du selbst dazuschreiben. Beim Teilen gibt es keine Vorschläge, dort liest erst der Mac den Beleg. Ob der Beleg gemeinsam oder privat ist, wählst du vor dem Senden. Wer ausgetreten ist, steht unter **Bezahlt von** nicht mehr zur Wahl. Frühere Monate bleiben, wie sie sind. Ohne Netz wird später gesendet.
+
+Bei einem Umsatz von Hand sind Betrag, Händler und Datum nötig; als Datum steht heute da. Für eine Rückzahlung schaltest du **Gutschrift oder Erstattung** ein. BelegBox erstellt aus deinen Angaben einen **Eigenbeleg** als PDF, denn zu jedem Umsatz vom iPhone gehört ein Dokument. Er ist kein Ersatz für eine Rechnung oder einen Kassenbon. Am iPhone steht dabei „Ohne Originalbeleg“, am Mac heißt die Datei „eigenbeleg-001.pdf“. Geprüft wird der Umsatz am Mac wie ein Beleg. Gibst du denselben Kauf zweimal ein, entstehen zwei Einträge.
 
 „In Prüfung am Mac“ heißt: angekommen, aber noch nicht entschieden. Danach steht dort „Übernommen“ oder „Abgelehnt“ mit Grund.
 
-### Gemeinsam und Ausgleich
+### Umsätze und Ausgleich
 
-Beide Ansichten zeigen den Stand, den der Mac zuletzt gesendet hat. Private Positionen der anderen Person erscheinen nicht.
+Beide Ansichten zeigen den Stand, den der Mac zuletzt gesendet hat.
+
+- **Umsätze › Gemeinsam** zeigt alle gemeinsamen Umsätze. Trägst du nichts davon, steht dort zum Beispiel „Betrifft dich nicht“.
+- **Umsätze › Privat** zeigt nur Belege, die ganz dir gehören. Privates von anderen siehst du nie.
+- Ist ein Teil eines Belegs nur für eine Person, steht der Betrag dabei: „Gemeinsamer Teil, dazu 5,00 € nur für Mia“.
+- **Ausgleich** zeigt ab drei Personen zuerst deine Überweisungen. Darunter stehen die der anderen und **Wer trägt wie viel**.
+
+Verwendet der Mac eine neuere Version, bleibt der letzte Stand sichtbar, bis du das iPhone aktualisierst. Fehlen deine privaten Umsätze, aktualisiere BelegBox am Mac und gleiche dort ab.
+
+## Familie mit bis zu fünf Personen
+
+Zu zweit bleibt alles wie bisher. Ab der dritten Person rechnet BelegBox für jede Person einen eigenen Anteil und einen eigenen Saldo.
+
+### Von Version 1.0 umsteigen
+
+Alle Geräte brauchen mindestens Version 1.1, **bevor** ihr eine dritte Person anlegt. Geht so vor:
+
+1. Alle Belege von den iPhones senden und alle Geräte ein letztes Mal abgleichen.
+2. BelegBox auf allen Macs und iPhones auf Version 1.1 aktualisieren. Am Mac stellt der erste Start die Datenbank um und legt vorher selbst eine Sicherung an. Danach öffnet Version 1.0 sie nicht mehr, auch wenn ihr zu zweit bleibt.
+3. Alle Geräte noch einmal abgleichen und prüfen, ob der Ausgleich stimmt.
+4. Unter **Einstellungen › Sicherung** eine Sicherung auf einem anderen Datenträger anlegen.
+5. Erst jetzt die dritte Person anlegen, siehe unten.
+6. Danach einmal abgleichen und noch einmal sichern. Erst dabei kommen die neuen Schlüssel in die Sicherung, siehe [Neue Schlüssel sichern](#neue-schlüssel-sichern).
+
+**Dafür gibt es keinen Weg zurück.** Ab der dritten Person kann Version 1.0 die Daten in der Cloud nicht mehr lesen. Sie hält den Abgleich an und verlangt eine neuere Version. Das bleibt so, auch wenn später wieder nur zwei Personen übrig sind.
+
+Solange ihr zu zweit seid, dürfen Geräte mit 1.0 und 1.1 nebeneinander laufen. Hat jemand einen Artikel eingetragen, brauchen Macs mindestens 1.0.2.
+
+### Person anlegen
+
+Beim ersten Start am Mac trägst du mit **Weitere Person hinzufügen** gleich alle ein, zwei bis fünf. Später geht es am Mac unter **Einstellungen › Haushalt › Person hinzufügen …**:
+
+1. Nur bei der dritten Person: Unter „Vor der dritten Person“ auf **Jetzt sichern …** klicken und bestätigen, dass alle Geräte mindestens BelegBox 1.1 haben und abgeglichen sind. Ohne gelungene Sicherung wird niemand angelegt.
+2. Den **Namen** eintragen. Jeder Name darf nur einmal vorkommen.
+3. Bei **Macht mit ab** den Monat wählen. Er und alle späteren Monate müssen offen sein. Ist einer schon abgeschlossen, öffne ihn wieder oder wähle einen späteren.
+4. Die neue Aufteilung für alle eintragen und auf **Person anlegen** klicken. Vorbelegt sind die Anteile, die im gewählten Monat gelten; was du selbst geändert hast, bleibt beim Wechsel des Monats stehen.
+
+Mit eingerichtetem Abgleich lässt sich das Anlegen nicht rückgängig machen, auch nicht mit ⌘Z. Frühere Monate bleiben unverändert. Ein Haushalt hat höchstens fünf Personen. Wer ausgetreten ist, zählt bis zum Jahresende mit, außer du [entfernst die Person vorher](#ausgetretene-entfernen).
+
+### Neue Schlüssel sichern
+
+Kommt eine Person dazu, tritt eine aus oder wird ein Gerät entzogen, gelten in der Cloud neue Schlüssel. Ältere Sicherungen enthalten sie nicht. Geht dann dein einziger Mac mit vollem Zugang verloren, lässt sich alles Spätere in der Cloud nicht mehr lesen.
+
+- Hast du unter **Einstellungen › Sicherung** einen eigenen Ordner für automatische Sicherungen gewählt, sichert BelegBox sofort noch einmal dorthin. Die automatische Sicherung vom selben Tag wird dabei ersetzt.
+- Sonst steht unter **Haushalt** und **Geräte** ein Hinweis. Klicke auf **Jetzt sichern …** und wähle ein anderes Laufwerk. Der Hinweis verschwindet erst nach einer gelungenen Sicherung.
+
+### Geräte der neuen Person freigeben
+
+1. Nach dem Anlegen am Mac einmal abgleichen. Erst dann gibt es den Bereich der neuen Person in der Cloud.
+2. Den Cloud-Ordner für sie freigeben, mit Schreibrecht.
+3. Ihr Gerät einrichten und wie [jedes neue Gerät](#neues-gerät-freigeben) freigeben. BelegBox fragt **Wem gehört das Gerät?** Bei einem Mac wählst du auch, wie viel er sehen darf. Voller Zugang ist nie vorausgewählt.
+
+**Offene Anfragen neu stellen:** Kommt eine Person dazu, tritt eine aus oder wird ein Gerät entzogen, gelten neue Schlüssel. Ein Vergleichscode von vorher passt dann nicht mehr. Frage auf dem Gerät neu an. Schon freigegebene Geräte sind nicht betroffen.
+
+### Aufteilung nach Anteilen
+
+Jede Person bekommt einen Anteil, als Verhältnis oder in Prozent. Bei 2 : 2 : 1 tragen Alex und Kim je zwei Teile und Mia einen Teil. In Prozent sind das 40, 40 und 20.
+
+- **0** heißt: Die Person macht mit, trägt aber nichts von den gemeinsamen Ausgaben. Zahlt sie etwas, bekommt sie es zurück.
+- Bei Prozent bekommt eine Person den Rest auf 100. Wechselst du zwischen Prozent und Verhältnis, rechnet BelegBox die Aufteilung um. Geht sie nicht genau auf, wie 1 : 1 : 1, zeigen die Felder gerundete Werte in Grau; genau gilt weiter 1 : 1 : 1, bis du etwas einträgst.
+- Wer in der Aufteilung eines Monats fehlt, macht in diesem Monat nicht mit.
+- Löschst du eine Aufteilung, sagt BelegBox vorher, wer dann nicht mehr oder wieder mitmacht. Ändert sich das, müssen die betroffenen Monate offen sein. Wessen Zugang beendet ist, kommt so nicht zurück.
+- Bleibt ein Cent übrig, verteilt BelegBox ihn nach fester Regel. Die Summe stimmt immer.
+
+### Umsatz nur für einen Teil der Familie
+
+Betrifft ein Umsatz nicht alle, wähle bei der Aufteilung **Eigene Quote oder nur einige** und kreuze an, wer ihn trägt. Die Zahl daneben ändert das Verhältnis. Das geht auch für einzelne Positionen. Trägt ihn genau eine Person, wähle „Nur …“ mit ihrem Namen.
+
+In der Prüfansicht teilt **Alle zu gleichen Teilen** jede Zeile unter allen auf, die in ihrem Abrechnungsmonat mitmachen. Fehlt einer Zeile der Monat, bleibt sie unverändert. Wer im Monat nicht mitmacht, steht in den Auswahllisten unten, zum Beispiel als „Mia (ausgetreten)“. Entfernte Personen fehlen dort, außer sie sind schon ausgewählt.
+
+Beispiel: Alex kauft Kinokarten für 30 € für sich und Mia. Bei **Eigene Quote oder nur einige**: Alex 1, Mia 1. Beide tragen 15 €, Kim trägt nichts.
+
+### Ausgleich mit wenigen Überweisungen
+
+BelegBox rechnet für jede Person aus, was sie bezahlt hat und was sie tragen muss. Aus den Unterschieden entstehen möglichst wenige Überweisungen, bei drei Personen höchstens zwei, bei fünf höchstens vier.
+
+Beispiel: 900 € gemeinsame Ausgaben, Aufteilung 2 : 2 : 1.
+
+| Person | Bezahlt | Anteil | Unterschied |
+|---|---|---|---|
+| Alex | 600 € | 360 € | bekommt 240 € |
+| Kim | 300 € | 360 € | zahlt 60 € |
+| Mia | 0 € | 180 € | zahlt 180 € |
+
+Ergebnis: Kim überweist Alex 60 €, Mia überweist Alex 180 €.
+
+Eine Überweisung kann an jemanden gehen, mit dem du gar nichts gemeinsam gekauft hast. Das ist richtig so: Es spart Umwege, und am Ende stimmt es für alle. Erfasse jede Überweisung einzeln als Zahlung. Im Formular stehen die offenen Überweisungen zum Anklicken.
+
+**Teilerstattungen:** Kommt das Geld für einen Einkauf in mehreren Teilen zurück, wird jeder Teil für sich gerundet. Bei einzelnen Personen können deshalb einzelne Cent abweichen. Die Summe stimmt immer. Eine Erstattung des ganzen Betrags auf einmal hebt den Einkauf für jede Person auf den Cent genau auf.
+
+### Wer sieht was
+
+Verborgen bleibt nur, was die zahlende Person ganz allein trägt.
+
+| Umsatz | Wer ihn sieht |
+|---|---|
+| Gemeinsam für alle | alle |
+| Eigene Quote für einen Teil der Familie | alle, auch wer nichts davon trägt |
+| Kim bezahlt etwas nur für Mia | alle |
+| Kim bezahlt etwas nur für sich | nur Kim und Macs mit vollem Zugang |
+
+- **Macs mit vollem Zugang sehen alles**, auch die privaten Belege aller Personen. Gib vollen Zugang nur, wenn das alle wollen.
+- Neue Personen sehen gemeinsame Belege auch aus der Zeit, bevor sie dazukamen: am iPhone und iPad den laufenden Monat und die elf davor. Ein Mac mit eingeschränktem Zugang bekommt alle gemeinsamen Belege, auch ältere.
+- Ist noch unklar, wen ein Umsatz betrifft, erscheint er auf keinem iPhone und auf keinem Mac mit eingeschränktem Zugang.
+- Den Ausgleich mit allen Überweisungen und die Namen sehen alle.
+- Eine eigene Quote von 100 : 0 nur zwischen den ersten beiden Personen gilt auf Macs weiter als gemeinsam, wie in Version 1.0. Soll ein Beleg verborgen sein, wähle **Privat**.
+
+### Wenn jemand austritt
+
+Klicke am Mac mit vollem Zugang unter **Einstellungen › Haushalt** neben der Person auf **Austritt …**. Das hat zwei Teile:
+
+1. **Aufteilung:** Bei **Nicht mehr dabei ab** den ersten Monat ohne die Person wählen und die neue Aufteilung der übrigen eintragen. Mindestens zwei Personen müssen bleiben. Offene Beträge aus früheren Monaten gleicht ihr weiter ganz normal aus.
+2. **Zugang der Geräte:** **Zugang aller Geräte sofort beenden** angekreuzt lassen. Bei einem Mac mit vollem Zugang, der schon vor der dritten Person dabei war, weiß BelegBox nicht, wem er gehört. Den musst du selbst angeben. Zum Schluss auf **Teilnahme beenden** klicken. Am eigenen Mac der Person geht das nicht. Zu zweit gibt es keinen Knopf **Austritt …**.
+
+Öffne vorher BelegBox auf den Geräten der Person, damit alle Belege gesendet sind. BelegBox gleicht vor dem Ende des Zugangs noch einmal ab. Gelingt das nicht, erscheint eine Warnung. Wähle dann **Noch einmal abgleichen**, oder bestätige, dass Belege verloren gehen dürfen. Was zu spät ankommt, übernimmt BelegBox nicht, meldet es aber unter **Geräte** und **Abgleich**.
+
+Bleiben die Geräte zunächst freigegeben, etwa bis alles ausgeglichen ist, beendest du sie später über **Zugang beenden**. Bis dahin kann die Person mit **Wieder dabei …** zurückkommen.
+
+**Ohne Cloud:** Hast du die Cloud getrennt, kannst du den Zugang trotzdem beenden. Auf diesem Mac gilt es sofort, in der Cloud erst, wenn du ihn wieder mit demselben Ordner verbindest. Bis dahin können die Geräte der Person dort weiter alles lesen. Entferne deshalb sofort ihren Zugang zur Cloud.
+
+Danach wie bei einem [verlorenen Gerät](#verlorenes-gerät-entziehen) den Zugang zur Cloud sperren und eine neue Sicherung anlegen.
+
+**Regeln anpassen:** Händlerregeln, wiederkehrende Umsätze und Zahlungsmittel, die die Person nennen, bleiben unverändert. Der Dialog zählt sie auf; passe sie danach unter **Einstellungen** an. Trägt eine Regel die Person in einen Monat ein, in dem sie nicht mitmacht, steht der Umsatz unter „Zu prüfen“ und zählt erst, wenn du ihn geprüft hast.
+
+Der bisherige Verlauf bleibt lesbar, samt Namen. Was die Geräte der Person schon geladen haben, lässt sich nicht zurückholen. Ist ihr Zugang einmal beendet, bekommt sie unter ihrem alten Eintrag nie wieder ein Gerät. Ihre iPhones und Macs melden **Teilnahme beendet** und fragen nicht mehr an; Belege, die dort noch nicht gesendet sind, bleiben auf dem Gerät. Kommt sie zurück, lege sie als neue Person an, wenn noch Platz ist. Auf ihrem iPhone wählt sie dann **Verbindung trennen** und richtet es neu ein. Weil jeder Name nur einmal vorkommen darf, benenne den alten Eintrag vorher um, zum Beispiel in „Mia (früher)“.
+
+### Ausgetretene entfernen
+
+Wer nicht mehr mitmacht oder in keiner Aufteilung steht, steht am Mac unter **Einstellungen › Haushalt** im Bereich **Frühere Personen**. Mit dem Schalter **Entfernt** machst du sofort Platz für ein neues Mitglied. Umsätze, Belege, Abschlüsse und der Name bleiben unverändert.
+
+- Ohne den Schalter wird der Platz im neuen Jahr frei. Wer bis März 2026 dabei war, zählt also ab Januar 2027 nicht mehr mit.
+- Wer in keiner Aufteilung steht und nie Zugang hatte, behält den Platz, bis du die Person entfernst oder mit **Aufnehmen …** dazunimmst. Das kann vorkommen, wenn ihr an zwei Macs gleichzeitig jemanden anlegt oder eine alte Aufteilung löscht.
+- Entfernen geht erst, wenn die Person nicht mehr mitmacht und auch in keiner späteren Aufteilung steht. Haben ihre Geräte noch Zugang, wähle zuerst **Zugang beenden**. Solange der Zugang besteht, bleibt der Platz belegt, auch im neuen Jahr.
+- Ist noch Geld offen, steht es dabei. Entfernen geht trotzdem, und ihr gleicht wie gewohnt aus.
+- Solange ein Platz frei ist, kannst du den Schalter zurückstellen. Direkt danach geht auch ⌘Z. Einen Austritt nimmt ⌘Z nicht mehr zurück, wenn der Zugang beendet oder ein betroffener Monat abgeschlossen ist.
+- In jedem Monat machen höchstens fünf mit. Nimmst du jemanden ab einem früheren Monat auf, in dem noch alle fünf dabei waren, nennt BelegBox den ersten möglichen Monat.
+
+### Farben
+
+Am Mac wählst du unter **Einstellungen › Haushalt** mit **Farbe ändern** für jede Person eine von zehn Farben, auch zu zweit. **Automatisch** überlässt die Wahl BelegBox.
+
+- Ohne Wahl bleiben die ersten beiden Personen bei ihren bisherigen Farben. Wer neu dazukommt, bekommt gleich eine freie und behält sie, auch wenn später jemand austritt.
+- Hat schon jemand die Farbe, fragt BelegBox nach. Ist sie dort nur automatisch vergeben, bekommt die andere Person eine neue. Sonst haben danach beide dieselbe.
+- ⌘Z nimmt die Wahl zurück. Im Verlauf des Monats steht, wer welche Farbe bekommen hat.
+- **Zu zweit** gilt die Wahl an diesem Mac und nach dem nächsten Abgleich auf den iPhones, aber nicht an einem zweiten Mac. Wählt dort jemand andere Farben, zeigt das iPhone die des Macs, der zuletzt abgeglichen hat. **Ab der dritten Person** gelten die Farben auf allen Geräten, auch die vorher gewählten.
+- Haben zwei Macs gleichzeitig dieselbe Farbe vergeben, steht dort ein Hinweis.
+
+### Mehr als fünf Personen
+
+Legen zwei Macs gleichzeitig jemanden an, können es mehr als fünf werden. BelegBox zeigt dann einen Hinweis. Verloren geht nichts. Entscheidet, wer wieder austritt; bis dahin lässt sich vielleicht nicht für jede Person ein Gerät freigeben. Austreten kann auch, wer noch gar kein Gerät hat. Steht jemand danach in keiner Aufteilung, wähle **Zugang beenden**, falls es angeboten wird, und schalte dann unter **Frühere Personen** auf **Entfernt**.
+
+Zeigt BelegBox nach gleichzeitigen Änderungen einen Konflikt, lässt sich die andere Fassung nur übernehmen, wenn dafür Platz ist. Die verwendete Fassung kannst du immer behalten.
 
 ## Sicherheit
-
 
 BelegBox verschlüsselt deine Daten auf dem Gerät, in Sicherungen und in der Cloud. Lesen kann sie nur eine entsperrte BelegBox auf einem freigegebenen Gerät. Wo hier **Einstellungen › Sicherheit** steht, tippst du am iPhone dort auf „Passwort, Sperre und Code“.
 
@@ -210,7 +380,7 @@ Davor schützt BelegBox nicht:
 
 ### Passwort festlegen
 
-Beim ersten Start richtest du auf jedem Gerät ein eigenes BelegBox-Passwort ein. Es gilt nur dort und wird nirgends übertragen. Gib es niemandem weiter, auch nicht der anderen Person im Haushalt.
+Beim ersten Start richtest du auf jedem Gerät ein eigenes BelegBox-Passwort ein. Es gilt nur dort und wird nirgends übertragen. Gib es niemandem weiter, auch nicht den anderen im Haushalt.
 
 1. Unter „BelegBox-Passwort festlegen“ das Passwort zweimal eingeben. Es braucht mindestens 8 Zeichen, ein längeres schützt besser. Dann **Weiter** wählen.
 2. BelegBox zeigt den Wiederherstellungscode. Schreib ihn vollständig auf oder lege ihn mit **Code kopieren** in deiner Passwortverwaltung ab. Dann **Ich habe ihn notiert** wählen.
@@ -274,11 +444,25 @@ Hast du Touch ID oder Face ID eingeschaltet, kommst du auch damit in die App. Zu
 Ein neues Gerät sieht zuerst nichts. Freigeben kann es nur ein entsperrter Mac mit vollem Bestand.
 
 1. BelegBox auf dem neuen Gerät installieren, Passwort und Code einrichten.
-2. Dieselbe Cloud wie auf den anderen Geräten einrichten. Ein iPhone fragt danach von selbst an, am Mac wählst du **Einstellungen › Abgleich › Freigabe anfragen**. Das neue Gerät zeigt einen Vergleichscode. Zeigt der Mac keine Anfrage oder verlangt er eine Aktualisierung, läuft auf einem der beiden Geräte eine ältere Fassung: BelegBox dort aktualisieren und neu anfragen.
-3. Am freigegebenen Mac **Einstellungen › Abgleich** öffnen und unter „Anfragen“ **Freigeben …** wählen. Fehlt die Anfrage, hilft **Nach Anfragen suchen**.
-4. Den Code eingeben, den das neue Gerät zeigt. Beim Mac wählst du, was er bekommt; beim iPhone nennt es der Dialog. Dann **Freigeben**.
+2. Dieselbe Cloud wie auf den anderen Geräten einrichten. Danach zeigt das neue Gerät einen Vergleichscode.
+   - **iPhone:** Es fragt von selbst an.
+   - **Neuer Mac:** Wähle beim ersten Start **Mit vorhandenem Haushalt verbinden**. Wähle Dienst und Ordner, dann, wem der Mac gehört. Klicke auf **Freigabe anfragen**.
+   - **Mac, auf dem BelegBox schon eingerichtet ist:** Richte den Ordner unter **Einstellungen › Abgleich** ein. Klicke dann unter **Einstellungen › Geräte** auf **Freigabe anfragen**.
 
-Zeigt das iPhone mehrere Kennzeichen zur Auswahl, nimm das, das am Mac neben der Person steht. Belege, die du vor einem Wechsel des Haushalts erfasst hast, hält das iPhone zurück und sendet sie erst nach deiner Bestätigung.
+   Zeigt der Mac keine Anfrage oder verlangt er eine Aktualisierung, läuft auf einem der beiden Geräte eine ältere Fassung: BelegBox dort aktualisieren und neu anfragen.
+3. Am freigegebenen Mac **Einstellungen › Geräte** öffnen und unter „Anfragen“ **Freigeben …** wählen. Fehlt die Anfrage, hilft **Nach Anfragen suchen**.
+4. Den Code eingeben, den das neue Gerät zeigt. Ab drei Personen wählst du auch, wem das Gerät gehört. Beim Mac wählst du, was er bekommt; beim iPhone nennt es der Dialog. Setze das Häkchen darunter und klicke auf **Freigeben**.
+
+Bis zur Freigabe zeigt der neue Mac „Wartet auf Freigabe“, danach „Wartet auf den ersten Abgleich“. Sobald Namen und Aufteilung da sind, öffnet sich BelegBox von selbst. Du kannst es zwischendurch schließen.
+
+Ein neuer Mac ändert nie Namen, Personen oder Aufteilungen des Haushalts. Hast du dort vorher schon welche eingetragen, gelten nach der Freigabe die des Haushalts. Liegen auf dem Mac schon eigene Umsätze oder Belege, legt BelegBox vor dem Zusammenführen eine Sicherung an:
+
+- **Zu zweit** werden beide Bestände samt Namen und Aufteilungen zusammengeführt. Weichen sie voneinander ab, fragt BelegBox nach.
+- **Ab drei Personen** gelten Namen und Aufteilungen des Haushalts; deine Umsätze kommen dazu. Gibt es auf dem Mac eine Person, die der Haushalt nicht kennt, lehnt BelegBox ab. Übertragen und geändert wird dann nichts.
+
+Zeigt das neue Gerät mehrere Kennzeichen zur Auswahl, nimm das, das am freigegebenen Mac unter „Geräte“ neben der Person steht. Belege, die du vor einem Wechsel des Haushalts erfasst hast, hält das iPhone zurück und sendet sie erst nach deiner Bestätigung.
+
+Kommt nach der Anfrage eine Person dazu, tritt eine aus oder wird ein Gerät entzogen, frage auf dem neuen Gerät neu an.
 
 Sind die Codes verschieden, lehne ab. Prüfe dann, wer Zugang zu eurer Cloud hat.
 
@@ -287,21 +471,21 @@ Für einen Mac gibt es zwei Umfänge:
 | Umfang | Das bekommt der Mac |
 |---|---|
 | Nur gemeinsame Belege und eigene private | Gemeinsame Umsätze samt Belegen und die privaten seiner Person. Für private Belege der anderen fehlen ihm die Schlüssel. |
-| Alles, auch private Belege beider Personen | Den vollen Bestand. |
+| Alles, auch die privaten Belege aller Personen | Den vollen Bestand. |
 
 Für den eingeschränkten Mac gilt:
 
 - Sein Bestand muss bei der Anfrage leer sein. Der Umfang lässt sich später nicht ändern; dafür den Zugang beenden, BelegBox dort leer einrichten und neu freigeben.
 - Die ersten Daten kommen, sobald ein Mac mit vollem Zugang das nächste Mal abgeglichen hat.
 - Machst du einen gemeinsamen Beleg später privat, verschwindet er dort mit dem nächsten Abgleich, samt Original. Sicherungen, Exporte und was die Person schon gesehen hat, holt das nicht zurück.
-- Enthält ein Dokument auch private Zeilen der anderen Person, etwa ein Kontoauszug, erscheinen dort nur die gemeinsamen Umsätze, ohne das Original.
-- Monate abschließen und wieder öffnen, Geräte freigeben und den Haushalt auflösen geht nur an einem Mac mit vollem Zugang.
+- Enthält ein Dokument auch private Zeilen einer anderen Person, etwa ein Kontoauszug, erscheinen dort nur die gemeinsamen Umsätze, ohne das Original.
+- Namen, Personen, Farben und Aufteilungen ändern, Monate abschließen und wieder öffnen, Geräte freigeben und den Haushalt auflösen geht nur an einem Mac mit vollem Zugang.
 
-**Ein Mac mit vollem Zugang sieht die privaten Belege beider Personen.** Aktualisiert zuerst alle Macs, bevor ihr einen eingeschränkt freigebt. Ein iPhone sieht nur gemeinsame Umsätze, den Ausgleich und die eigenen Einreichungen. Eine andere Person in den Einstellungen zu wählen, öffnet keine weiteren Daten.
+**Ein Mac mit vollem Zugang sieht die privaten Belege aller Personen.** Er ist nie vorausgewählt; du musst ihn bewusst wählen. Aktualisiert zuerst alle Macs, bevor ihr einen eingeschränkt freigebt. Ein iPhone sieht nur gemeinsame Umsätze, die ganz privaten seiner Person, den Ausgleich und die eigenen Einreichungen. Eine andere Person in den Einstellungen zu wählen, öffnet keine weiteren Daten.
 
 ### Verlorenes Gerät entziehen
 
-1. An einem Mac mit vollem Bestand unter **Einstellungen › Abgleich › Freigegebene Geräte** beim Gerät **Entziehen …** wählen. Neue Daten sind damit für das Gerät unlesbar.
+1. An einem Mac mit vollem Bestand unter **Einstellungen › Geräte › Freigegebene Geräte** beim Gerät **Entziehen …** wählen. Neue Daten sind damit für das Gerät unlesbar.
 2. Den Cloud-Zugang sperren. Nextcloud: das App-Passwort dieses Geräts widerrufen. iCloud Drive: das Gerät aus dem Apple-Account entfernen oder die Ordnerfreigabe beenden.
 3. Das Gerät mit „Wo ist?“ sperren oder löschen.
 4. Unter **Einstellungen › Sicherung** eine neue Sicherung anlegen. Ältere enthalten noch die bisherigen Schlüssel.
@@ -317,9 +501,11 @@ Ohne Netz gilt der Entzug zunächst nur auf diesem Mac. BelegBox zeigt dann „N
 Das geht am Mac, zum Beispiel nach einem Verlust:
 
 1. BelegBox installieren, Passwort und Code für diesen Mac festlegen.
-2. Bei Namen und Aufteilung **Stattdessen eine Sicherung wiederherstellen …** wählen. Ist BelegBox schon eingerichtet: **Einstellungen › Sicherung › Sicherungsdatei wählen …**
+2. Bei „Wie möchtest du beginnen?“ **Stattdessen eine Sicherung wiederherstellen …** wählen. Ist BelegBox schon eingerichtet: **Einstellungen › Sicherung › Sicherungsdatei wählen …**
 3. Unter „Passwort oder Code“ eingeben, was beim Erstellen der Sicherung galt, und **Prüfen** wählen.
 4. Die Zusammenfassung prüfen und **Bestand ersetzen** wählen.
+
+**Ist die Sicherung älter als die letzten Schlüssel,** meldet der Abgleich, dass dieser Mac keinen Schlüssel hat. Gibt es noch einen anderen Mac mit vollem Zugang, öffne ihn und gleiche ab. Kennt die Sicherung ihn noch nicht, richte BelegBox hier ohne Sicherung neu ein und gib es dort frei. Gibt es keinen, wähle **Einstellungen › Geräte › Verlorenen Mac ersetzen …**. Der Abgleich läuft dann wieder. Was seit der Sicherung dazukam, fehlt endgültig: Umsätze, Belege, Personen und Freigaben. Lege fehlende Personen neu an und gib ihre Geräte neu frei.
 
 Zum Entsperren gelten weiter das Passwort und der Code dieses Macs, nicht die aus der Sicherung. Danach fehlt, was seit der Sicherung dazukam. War der Abgleich eingerichtet, kommt es aus der Cloud zurück, sofern das Gerät freigegeben ist.
 
@@ -358,19 +544,19 @@ BelegBox löscht nur die angezeigten Dateien und nur, wenn sich der neue Bestand
 
 #### Cloud umstellen
 
-1. Am ersten Mac **Einstellungen › Abgleich › Verschlüsselt übernehmen …** wählen. BelegBox legt eine Sicherung an, überträgt alles verschlüsselt in neue Ordner und prüft das Ergebnis. Fassungen, die sich noch nicht umstellen lassen, halten danach an und verlangen ein Update.
-2. Den zweiten Mac und die iPhones [freigeben](#neues-gerät-freigeben). Den Ordner für die zweite Person erst freigeben, wenn der unverschlüsselte Bestand gelöscht ist.
+1. Am ersten Mac **Einstellungen › Geräte › Verschlüsselt übernehmen …** wählen. BelegBox legt eine Sicherung an, überträgt alles verschlüsselt in neue Ordner und prüft das Ergebnis. Fassungen, die sich noch nicht umstellen lassen, halten danach an und verlangen ein Update.
+2. Weitere Macs und die iPhones [freigeben](#neues-gerät-freigeben). Den Ordner für andere Personen erst freigeben, wenn der unverschlüsselte Bestand gelöscht ist.
 
 Ein iPhone mit der alten Fassung sendet bis zum Update weiter unverschlüsselt. Der Mac holt auch diese Belege ab. Deshalb die iPhones zuerst aktualisieren.
 
-Den alten Bestand in der Cloud zeigt **Einstellungen › Abgleich › Unverschlüsselter Bestand › Suchen und anzeigen …**. Vor dem Löschen prüft BelegBox, ob alles verschlüsselt übernommen ist, und löscht genau die gezeigten Dateien. Bestätige erst, wenn alle Geräte laufen und du eine neue Sicherung geöffnet hast.
+Den alten Bestand in der Cloud zeigt **Einstellungen › Geräte › Unverschlüsselter Bestand › Suchen und anzeigen …**. Vor dem Löschen prüft BelegBox, ob alles verschlüsselt übernommen ist, und löscht genau die gezeigten Dateien. Bestätige erst, wenn alle Geräte laufen und du eine neue Sicherung geöffnet hast.
 
 Diese Kopien erreicht BelegBox nicht oder nicht sicher. Räume sie selbst auf:
 
 | Kopie | Was du tun kannst |
 |---|---|
 | Papierkorb am Mac | entleeren |
-| Papierkorb der Cloud | Nextcloud: „Gelöschte Dateien“ leeren. iCloud Drive: „Zuletzt gelöscht“ leeren. Auch bei der anderen Person nachsehen. |
+| Papierkorb der Cloud | Nextcloud: „Gelöschte Dateien“ leeren. iCloud Drive: „Zuletzt gelöscht“ leeren. Auch bei den anderen Personen nachsehen. |
 | Versionsverlauf der Cloud | Nextcloud hebt ältere Fassungen auf. Dort löschen oder den Ablauf abwarten. |
 | Sicherungen des Cloud-Anbieters | Den Betreiber nach der Aufbewahrung fragen. |
 | Time Machine und andere Sicherungen des Macs | Alte Stände enthalten den alten Bestand. Sicherungen verschlüsseln oder die alten Stände löschen. |
@@ -409,7 +595,11 @@ Touch ID und Face ID ersetzen Passwort und Code nicht. **Niemand kann verlorene 
 | „Eine andere BelegBox verwendet diesen Bestand gerade“ | Das andere BelegBox beenden und erneut versuchen. |
 | „Die Schlüsseldatei dieses Geräts ist beschädigt.“ | Mac: auf der Sperrseite **Sicherung wählen …** und mit dem damaligen Passwort oder Code einsetzen. Danach gilt dieses Passwort. Den Datenordner vorher nicht löschen. |
 | „Eine verschlüsselte Datei ist verändert, vertauscht oder gehört zu einem anderen Schlüssel.“ | Nichts löschen. Prüfen, wer Zugang zur Cloud hat, und die Datei dort aus dem Versionsverlauf zurückholen. |
-| „In der Cloud liegen Daten einer neueren Version von BelegBox.“ | BelegBox auf diesem Mac aktualisieren. Bis dahin ruht hier der Abgleich, eigene Änderungen warten. Das passiert mit Version 1.0.0 und 1.0.1, sobald ein anderes Gerät einen Artikel eingetragen hat. Verloren geht nichts. |
+| „In der Cloud liegen Daten einer neueren Version von BelegBox.“ | BelegBox auf diesem Mac aktualisieren. Bis dahin ruht hier der Abgleich, eigene Änderungen warten. Das passiert mit Version 1.0.0 und 1.0.1, sobald ein anderes Gerät einen Artikel eingetragen hat, und mit jeder Version vor 1.1, sobald eine dritte Person angelegt ist. Verloren geht nichts. |
+| Der Vergleichscode passt nicht, obwohl er richtig abgetippt ist | Seit der Anfrage kam eine Person dazu, trat eine aus oder wurde ein Gerät entzogen. Auf dem neuen Gerät neu anfragen. |
+| Eine Person lässt sich nicht anlegen | Alle fünf Plätze sind belegt, der Name ist vergeben oder ein Monat ab dem Beginn ist abgeschlossen. Wer in diesem Jahr ausgetreten ist, belegt noch einen Platz. Du kannst ihn [vorher frei machen](#ausgetretene-entfernen). |
+| Ihr habt plötzlich mehr als fünf Personen | Zwei Macs haben gleichzeitig jemanden angelegt. Es geht nichts verloren. Entscheidet, wer wieder austritt. |
+| „In der Cloud liegen Daten, für die dieses Gerät keinen Schlüssel hat.“ | Einen anderen freigegebenen Mac öffnen und abgleichen. Stammt dieser Mac aus einer älteren Sicherung und gibt es keinen anderen: siehe [Sicherung auf einem neuen Gerät öffnen](#sicherung-auf-einem-neuen-gerät-öffnen). |
 | In der Cloud fehlen Daten | Dort aus dem Papierkorb zurückholen oder am Mac „Bestand ergänzen …“ wählen. |
 | „Auf diesem Mac fehlt eine Änderung, die ein anderer Mac schon kennt.“ | BelegBox auf allen anderen Macs öffnen und abgleichen. „Bestand ergänzen …“ nur, wenn die Änderung endgültig verloren ist. |
 | Die Datenbank lässt sich nicht öffnen | BelegBox verändert sie nicht und zeigt den Speicherort. Dort liegt auch der Ordner „Sicherungen“. |
