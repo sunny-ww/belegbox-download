@@ -37,14 +37,18 @@ Die App für iPhone und iPad ist fertig und wird gerade abschließend getestet. 
 
 ## Installieren
 
-Voraussetzung ist macOS 15 oder neuer.
+Voraussetzung ist ein Mac mit Apple-Chip (M1 oder neuer) und macOS 15 oder neuer. Auf Macs mit Intel-Prozessor läuft BelegBox nicht.
 
-1. Unter [Releases](../../releases/latest) die Datei `BelegBox-….dmg` laden und öffnen.
+1. Unter [Releases](https://github.com/sunny-ww/belegbox-download/releases/latest) die Datei `BelegBox-….dmg` laden und öffnen.
 2. BelegBox nach *Programme* ziehen und von dort starten.
 3. Passwort festlegen und den Wiederherstellungscode sicher aufbewahren. **Ohne Passwort und Code sind die Daten verloren**, auch der Herausgeber kann sie nicht wiederherstellen.
 4. Neuen Haushalt einrichten und Namen und Aufteilung eintragen. Läuft BelegBox schon auf einem anderen Mac, stattdessen mit dem vorhandenen Haushalt verbinden.
 
-Die App ist signiert und von Apple geprüft. Alles Weitere steht im [Benutzerhandbuch](Benutzerhandbuch.md).
+Die App ist signiert und von Apple geprüft. Wer den Download zusätzlich selbst prüfen möchte, vergleicht die Prüfsumme aus den Versionshinweisen mit der Ausgabe dieses Befehls im Terminal:
+
+    shasum -a 256 ~/Downloads/BelegBox-*.dmg
+
+Alles Weitere steht im [Benutzerhandbuch](Benutzerhandbuch.md).
 
 **Updates:** *BelegBox → Nach Updates suchen …* oder *Einstellungen → Updates*. Dort lässt sich auch eine automatische Suche einschalten (täglich, wöchentlich oder monatlich); ab Werk ist sie aus. Bei mehreren Macs bitte alle zusammen aktualisieren.
 
@@ -53,6 +57,10 @@ Die App ist signiert und von Apple geprüft. Alles Weitere steht im [Benutzerhan
 ## Vor dem Einsatz
 
 - BelegBox löst keine Überweisungen aus und ist keine Buchhaltung.
+
+## Fragen und Fehler
+
+Fragen, Fehler und Wünsche bitte als [Issue](https://github.com/sunny-ww/belegbox-download/issues) melden. Issues sind öffentlich: bitte keine Belege, Beträge, Namen oder Kontodaten hineinschreiben und auf Bildern unkenntlich machen.
 
 ## Datenschutz
 

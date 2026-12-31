@@ -4,6 +4,15 @@ Installation und Update stehen in der [Übersicht](README.md). Die App für iPho
 
 > Der Abgleich und die Familie mit mehr als zwei Personen sind bisher vor allem mit automatischen Tests geprüft. Lege regelmäßig eine Sicherung an einem anderen Ort an.
 
+## Inhalt
+
+- [So funktioniert die Abrechnung](#so-funktioniert-die-abrechnung)
+- [Mac](#mac)
+- [iPhone](#iphone)
+- [Familie mit bis zu fünf Personen](#familie-mit-bis-zu-fünf-personen)
+- [Sicherheit](#sicherheit)
+- [Wenn etwas nicht klappt](#wenn-etwas-nicht-klappt)
+
 ## So funktioniert die Abrechnung
 
 Ihr erfasst gemeinsame Ausgaben und wer sie bezahlt hat, zu zweit oder als [Familie mit bis zu fünf Personen](#familie-mit-bis-zu-fünf-personen). BelegBox teilt jede Ausgabe nach eurer Quote und zeigt am Monatsende, wer wem wie viel überweist. BelegBox löst nie selbst eine Überweisung aus.
